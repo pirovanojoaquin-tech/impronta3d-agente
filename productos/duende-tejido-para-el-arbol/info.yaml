@@ -1,0 +1,25 @@
+nombre: Duende tejido para el árbol
+descripcion: Duende de 10 cm con gorro y textura tejida, con argolla para colgar en
+  el arbolito o sentarlo en la repisa.
+personalizable: Color a elección (10 colores de PLA)
+precio: 5300
+gramos: 43.5
+tiempo: 3 h 18 min
+colores:
+- verde
+- rojo
+- crema
+destacado: false
+notas: null
+origen: printables
+diseno: null
+inspiracion: null
+printables_id: '1491538'
+url: https://www.printables.com/model/1491538-christmas-elves-christmas-holiday-ornaments-3-knit
+autor: Spearman Workshop
+licencia: CC-BY
+piezas:
+- archivo: Elf Full Knit orn.stl
+  printables_file_id: '6276806'
+  gramos: 43.5
+escala: 46.8514

@@ -1,0 +1,31 @@
+nombre: Servilleteros tejidos (x4)
+descripcion: Pack de 4 servilleteros con textura de punto y una estrella dorada. Visten
+  cada plato de la mesa de Nochebuena y se guardan para el año que viene.
+personalizable: Color a elección (10 colores de PLA)
+precio: 8000
+gramos: 66.0
+tiempo: 3 h 24 min
+colores:
+- rojo
+- crema
+- verde
+destacado: false
+notas: 'Pack de 4: gramos, tiempo y precio del pack.'
+origen: propio
+diseno: servilleteros-tejidos-x4
+inspiracion: Los servilleteros navideños de las mesas de fiestas. Diseño propio en
+  2 colores (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/servilleteros-tejidos-x4/cuerpo.stl
+  gramos: 15.9
+- archivo: acento.stl
+  ruta: disenos/servilleteros-tejidos-x4/acento.stl
+  gramos: 0.6
+  color: dorado
+escala: null
+reel: true

@@ -1,0 +1,34 @@
+nombre: Muñeco de nieve tejido
+descripcion: Muñeco de nieve de 14 cm con textura tejida, galera negra, bufanda y
+  nariz rojas. Para la repisa, la mesa o la entrada de casa; a los chicos les encanta.
+personalizable: Color a elección (10 colores de PLA)
+precio: 15500
+gramos: 128.8
+tiempo: 6 h 23 min
+colores:
+- blanco
+- crema
+destacado: false
+notas: null
+origen: propio
+diseno: muneco-de-nieve-tejido
+inspiracion: Los muñecos de nieve tejidos de la deco navideña nórdica. Diseño propio
+  en 3 colores (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/muneco-de-nieve-tejido/cuerpo.stl
+  gramos: 109.0
+- archivo: acento.stl
+  ruta: disenos/muneco-de-nieve-tejido/acento.stl
+  gramos: 10.9
+  color: negro
+- archivo: acento2.stl
+  ruta: disenos/muneco-de-nieve-tejido/acento2.stl
+  gramos: 8.8
+  color: rojo
+escala: null
+reel: true

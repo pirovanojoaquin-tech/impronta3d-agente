@@ -170,5 +170,45 @@
     "propuesto": "2026-11-09",
     "estado": "aprobado",
     "respondido": "2026-11-10"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Casita farol nevada",
+    "slug": "casita-farol-nevada",
+    "propuesto": "2026-11-16",
+    "estado": "aprobado",
+    "respondido": "2026-12-09"
+  },
+  {
+    "printables_id": "1491538",
+    "nombre": "Duende tejido para el árbol",
+    "slug": "duende-tejido-para-el-arbol",
+    "propuesto": "2026-11-16",
+    "estado": "aprobado",
+    "respondido": "2026-12-09"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Muñeco de nieve tejido",
+    "slug": "muneco-de-nieve-tejido",
+    "propuesto": "2026-11-16",
+    "estado": "aprobado",
+    "respondido": "2026-12-09"
+  },
+  {
+    "printables_id": "330464",
+    "nombre": "Reno Rupert",
+    "slug": "reno-rupert",
+    "propuesto": "2026-11-16",
+    "estado": "aprobado",
+    "respondido": "2026-12-09"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Servilleteros tejidos (x4)",
+    "slug": "servilleteros-tejidos-x4",
+    "propuesto": "2026-11-16",
+    "estado": "aprobado",
+    "respondido": "2026-12-09"
   }
 ]

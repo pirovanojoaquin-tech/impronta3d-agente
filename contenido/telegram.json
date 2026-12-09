@@ -60,7 +60,7 @@
     {
       "fecha": "2026-11-17T00:33:40+00:00",
       "texto": "SI 1,2,3,4,5 REEL 3,5",
-      "procesado": false
+      "procesado": true
     }
   ]
 }
