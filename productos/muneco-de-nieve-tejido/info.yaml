@@ -32,21 +32,14 @@ piezas:
   color: rojo
 escala: null
 reel: true
-en_uso:
-  foto:
-    id: 1L4q_S1atmc
-    nombre: mesa-gris-navidad
-  escena: apoyado
-  margen: 1.1
-  color: blanco
-  angulo: 8
-  giro: 20
-  punto:
-  - 650
-  - 1300
-  escala: 0.7
-  recorte:
-  - 0
-  - 0
-  - 1280
-  - 1600
+medidas_mm:
+  largo: 90
+  ancho: 87
+  alto: 138
+colores_png:
+- blanco
+- crema
+- negro
+- rojo
+- azul
+- verde
