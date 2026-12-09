@@ -132,16 +132,16 @@ dias:
       caption: |
         Regalos de Navidad por presupuesto 🎁
 
-        🎄 Hasta $5.000: reno Rupert, bola tejida para el árbol.
-        🎄 Hasta $10.000: gnomo, osito o duende tejidos, campana, portavela.
+        🎄 Hasta $5.000: reno Rupert.
+        🎄 Hasta $10.000: bola tejida, duende, gnomo u osito tejidos, campana, portavela.
         🎄 Para lucirse: porta pan dulce de Papá Noel, muñeco de nieve, farol árbol.
 
         Todo impreso a pedido. Escribinos por DM ✨
         #regalosnavideños #amigoinvisible #navidad2026 #decoracionnavideña
       slides:
         - {tipo: "info", titulo: "Regalos por presupuesto", items: ["Detalles chicos", "Adornos tejidos", "Para lucirse"]}
-        - {tipo: "info", titulo: "Detalles chicos", items: ["Reno Rupert", "Bola tejida para el árbol", "Ideal para el amigo invisible"]}
-        - {tipo: "info", titulo: "Adornos tejidos", items: ["Gnomo, osito y duende", "Campana tejida", "Portavela tejido"]}
+        - {tipo: "info", titulo: "Detalles chicos", items: ["Reno Rupert", "Duende tejido", "Ideal para el amigo invisible"]}
+        - {tipo: "info", titulo: "Adornos tejidos", items: ["Bola tejida, gnomo y osito", "Campana tejida", "Portavela tejido"]}
         - {tipo: "info", titulo: "Para lucirse", items: ["Porta pan dulce Papá Noel", "Muñeco de nieve tejido", "Farol árbol con estrellas"]}
         - {tipo: "cta", nombre_corto: "tu regalo de Navidad"}
     historias:
