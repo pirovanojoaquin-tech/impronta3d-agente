@@ -29,3 +29,26 @@ piezas:
   gramos: 22.2
   color: blanco
 escala: null
+en_uso:
+  foto:
+    id: _ne6O9qqhhg
+    nombre: mesa-oscura-arbol
+  escena: apoyado
+  margen: 1.1
+  params:
+    relleno: vela
+    radio: 15
+    alto: 30
+    base: 0
+  color: rojo
+  angulo: 12
+  giro: 30
+  punto:
+  - 1450
+  - 3330
+  escala: 0.85
+  recorte:
+  - 400
+  - 1100
+  - 2400
+  - 3600

@@ -29,3 +29,21 @@ piezas:
   color: dorado
 escala: null
 reel: true
+en_uso:
+  foto:
+    id: o3iZvGZtDng
+    nombre: madera-guirnalda
+  escena: apoyado
+  margen: 1.1
+  color: rojo
+  angulo: 35
+  giro: 0
+  punto:
+  - 1760
+  - 1050
+  escala: 0.6
+  recorte:
+  - 1120
+  - 0
+  - 2400
+  - 1600
