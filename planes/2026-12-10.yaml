@@ -1,4 +1,4 @@
-# Semana del 10 al 16/12/2026 (modo automático): 5 productos nuevos con imagen en uso, 2 reels
+# Semana del 10 al 16/12/2026 (modo automático): 3 productos nuevos con imagen en uso, 2 reels
 # (muñeco de nieve y servilleteros) y 2 posts generales de "pedí con tiempo" para Navidad.
 dias:
   - fecha: 2026-12-10
@@ -68,45 +68,44 @@ dias:
 
   - fecha: 2026-12-13
     post:
-      producto: duende-tejido-para-el-arbol
       caption: |
-        Llegó el ayudante de Papá Noel 🧝
+        Cómo armar un arbolito con estilo nórdico 🌲
 
-        Duende de 10 cm con gorro y textura tejida, con argolla para colgarlo del arbolito o sentarlo en la repisa. Hace juego con el reno, el gnomo y el osito tejidos.
+        1️⃣ Pocos colores: crema, blanco y madera, con un toque de rojo.
+        2️⃣ Texturas: adornos tejidos, piñas y cintas de arpillera.
+        3️⃣ Luces cálidas: guirnalda de luz amarilla, nunca blanca fría.
 
-        En verde, rojo o crema.
-        #duendenavideño #adornonavideño #navidad2026 #deconavidad
+        Guardalo para cuando armes el tuyo 📌
+        #arbolitodenavidad #decoracionnavideña #navidad2026 #deconordica
       slides:
-        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó el duende", subtitulo: "Tejido, para el árbol", etiqueta: "Nuevo"}
-        - {tipo: "hero", titulo: "El ayudante de Papá Noel", subtitulo: "Duende tejido · 10 cm", etiqueta: "Nuevo", sellos: ["Textura tejida", "Con argolla", "A pedido"]}
-        - {tipo: "colores"}
-        - {tipo: "medidas"}
-        - {tipo: "cta_producto", nombre_corto: "el duende tejido"}
+        - {tipo: "info", titulo: "Arbolito estilo nórdico", items: ["Pocos colores", "Texturas", "Luces cálidas"]}
+        - {tipo: "info", titulo: "1. Pocos colores", items: ["Crema y blanco de base", "Madera natural", "Un toque de rojo"]}
+        - {tipo: "info", titulo: "2. Texturas", items: ["Adornos tejidos", "Piñas y ramas secas", "Cintas de arpillera"]}
+        - {tipo: "info", titulo: "3. Luces cálidas", items: ["Guirnalda de luz amarilla", "Pocas y bien repartidas", "Velas LED en la base"]}
+        - {tipo: "cta", nombre_corto: "armar tu arbolito nórdico"}
     historias:
-      - {tipo: "hero", producto: "duende-tejido-para-el-arbol", etiqueta: "Nuevo", titulo: "Duende tejido", subtitulo: "Para el arbolito"}
-      - {tipo: "texto", etiqueta: "¿Sabías que...?", titulo: "Los duendes de Navidad", texto: "Según la tradición, los duendes ayudan a Papá Noel a fabricar los regalos en el Polo Norte."}
-      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Familia tejida", texto: "Reno, gnomo, osito y duende: armá una familia tejida para el arbolito. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Idea de deco", titulo: "Menos es más", texto: "Tres colores y muchas texturas: así se ve cálido y elegante sin recargar."}
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Pedí con tiempo", texto: "Encargá tus adornos antes del 18/12 para tenerlos en Navidad. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Impronta 3D", titulo: "Hecho a pedido", texto: "Cada pieza se imprime en 3D para vos, en el color que elijas."}
 
   - fecha: 2026-12-14
     post:
-      producto: reno-rupert
       caption: |
-        Rupert ya está listo para la Navidad 🦌
+        ¿Por qué nuestra deco es impresa en 3D? 🎄
 
-        Un renito sentado, con gorrito y líneas suaves. Chiquito y liviano: ideal para el amigo invisible, para sumar a un regalo o para la repisa.
+        Porque podemos hacer diseños que no existen en las tiendas, en el color que quieras y con nombres. Cada pieza se imprime a pedido, capa por capa.
 
-        En marrón, crema o rojo.
-        #renonavideño #amigoinvisible #navidad2026 #regalonavideño
+        Y no se rompe si se cae del arbolito 😉
+        #impresion3d #decoracionnavideña #navidad2026 #hechoamano
       slides:
-        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Rupert, el reno", subtitulo: "Para regalar", etiqueta: "Nuevo"}
-        - {tipo: "hero", titulo: "Un renito para regalar", subtitulo: "Reno Rupert", etiqueta: "Nuevo"}
-        - {tipo: "colores"}
-        - {tipo: "medidas"}
-        - {tipo: "cta_producto", nombre_corto: "el reno Rupert"}
+        - {tipo: "info", titulo: "¿Por qué impreso en 3D?", items: ["Diseños únicos", "En tu color", "No se rompe"]}
+        - {tipo: "info", titulo: "Cómo lo hacemos", items: ["Diseñamos cada pieza", "La imprimimos capa por capa", "La revisamos antes de entregarla"]}
+        - {tipo: "info", titulo: "Para tu casa", items: ["Adornos tejidos", "Faroles con vela LED", "Detalles para la mesa"]}
+        - {tipo: "cta", nombre_corto: "tu deco de Navidad"}
     historias:
-      - {tipo: "hero", producto: "reno-rupert", etiqueta: "Nuevo", titulo: "Reno Rupert", subtitulo: "Chiquito y simpático"}
-      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Amigo invisible", texto: "¿Presupuesto chico? Un renito es un regalo simpático que siempre queda bien."}
-      - {tipo: "texto", etiqueta: "Navidad", titulo: "Pedí con tiempo", texto: "Encargá antes del 18/12 para tenerlo en Navidad. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "¿Sabías que...?", titulo: "A prueba de gatos", texto: "Los adornos impresos en 3D no se rompen al caer. Si tu gato ama el arbolito, son para vos."}
+      - {tipo: "texto", etiqueta: "Personalizados", titulo: "Con nombres", texto: "Hacemos adornos con el nombre de cada uno de la familia. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Cuenta regresiva", texto: "Faltan 10 días para Navidad. Encargá antes del 18/12."}
 
   - fecha: 2026-12-15
     post:
@@ -132,16 +131,16 @@ dias:
       caption: |
         Regalos de Navidad por presupuesto 🎁
 
-        🎄 Hasta $5.000: reno Rupert.
-        🎄 Hasta $10.000: bola tejida, duende, gnomo u osito tejidos, campana, portavela.
-        🎄 Para lucirse: porta pan dulce de Papá Noel, muñeco de nieve, farol árbol.
+        🎄 Hasta $5.000: copo de nieve colgante, adorno de árbol con nombre, estrella para la punta.
+        🎄 Hasta $10.000: campana, portavela, bola, gnomo u osito tejidos.
+        🎄 Para lucirse: porta pan dulce de Papá Noel, muñeco de nieve, farol árbol con estrellas.
 
         Todo impreso a pedido. Escribinos por DM ✨
         #regalosnavideños #amigoinvisible #navidad2026 #decoracionnavideña
       slides:
-        - {tipo: "info", titulo: "Regalos por presupuesto", items: ["Detalles chicos", "Adornos tejidos", "Para lucirse"]}
-        - {tipo: "info", titulo: "Detalles chicos", items: ["Reno Rupert", "Duende tejido", "Ideal para el amigo invisible"]}
-        - {tipo: "info", titulo: "Adornos tejidos", items: ["Bola tejida, gnomo y osito", "Campana tejida", "Portavela tejido"]}
+        - {tipo: "info", titulo: "Regalos por presupuesto", items: ["Hasta $5.000", "Hasta $10.000", "Para lucirse"]}
+        - {tipo: "info", titulo: "Hasta $5.000", items: ["Copo de nieve colgante", "Adorno de árbol con nombre", "Estrella para la punta del árbol"]}
+        - {tipo: "info", titulo: "Hasta $10.000", items: ["Campana o portavela tejidos", "Bola tejida para el árbol", "Gnomo u osito tejidos"]}
         - {tipo: "info", titulo: "Para lucirse", items: ["Porta pan dulce Papá Noel", "Muñeco de nieve tejido", "Farol árbol con estrellas"]}
         - {tipo: "cta", nombre_corto: "tu regalo de Navidad"}
     historias:
