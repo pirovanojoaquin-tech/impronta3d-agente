@@ -1,0 +1,150 @@
+# Semana del 10 al 16/12/2026 (modo automático): 5 productos nuevos con imagen en uso, 2 reels
+# (muñeco de nieve y servilleteros) y 2 posts generales de "pedí con tiempo" para Navidad.
+dias:
+  - fecha: 2026-12-10
+    reel: {gancho: "Un muñeco de nieve que parece tejido", beneficios: ["Textura de lana, impreso en 3D", "Galera, bufanda y nariz", "Diseño propio Impronta 3D"], color: "blanco", angulo: 12}
+    post:
+      producto: muneco-de-nieve-tejido
+      caption: |
+        Este año el muñeco de nieve vive adentro de casa ⛄
+
+        Textura tejida, galera negra, bufanda y nariz rojas. Queda precioso en la repisa, en la mesa de Navidad o en la entrada, y a los chicos les encanta.
+
+        Diseño exclusivo Impronta 3D, impreso en 3 colores ✨
+        #munecodenieve #decoracionnavideña #navidad2026 #deconavidad
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó el muñeco de nieve", subtitulo: "Tejido, de 14 cm", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Parece de lana", subtitulo: "Muñeco de nieve tejido · 14 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "3 colores", "A pedido"]}
+        - {tipo: "colores"}
+        - {tipo: "medidas"}
+        - {tipo: "cta_producto", nombre_corto: "el muñeco de nieve"}
+    historias:
+      - {tipo: "hero", producto: "muneco-de-nieve-tejido", etiqueta: "Nuevo", titulo: "Muñeco de nieve", subtitulo: "Con galera y bufanda"}
+      - {tipo: "texto", etiqueta: "Idea de deco", titulo: "Rincón de invierno", texto: "Un muñeco de nieve, piñas y una guirnalda de luces cálidas: un rincón navideño en cinco minutos."}
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Pedí con tiempo", texto: "Imprimimos a pedido: si lo querés para Navidad, encargalo esta semana. Escribinos por DM."}
+
+  - fecha: 2026-12-11
+    post:
+      producto: casita-farol-nevada
+      caption: |
+        Una casita con la luz prendida, como en los cuentos de Navidad 🏠✨
+
+        Techo nevado y ventanas caladas: le ponés una vela LED adentro y la luz sale por las ventanas y la puerta. Con varias armás un pueblito en la repisa.
+
+        Diseño exclusivo Impronta 3D.
+        #casitasnavideñas #pueblitonavideño #navidad2026 #decoracionnavideña
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Luz en la ventana", subtitulo: "Casita farol nevada", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Una casita que ilumina", subtitulo: "Casita farol nevada · 8 cm", etiqueta: "Diseño propio", sellos: ["Vela LED", "Techo nevado", "A pedido"]}
+        - {tipo: "pasos", titulo: "Armá tu pueblito", pasos: ["Elegí 2 o 3 casitas de colores", "Poné una vela LED en cada una", "Sumá arbolitos y luces"], tono: "crema"}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "la casita farol"}
+    historias:
+      - {tipo: "hero", producto: "casita-farol-nevada", etiqueta: "Nuevo", titulo: "Casita farol", subtitulo: "Con techo nevado"}
+      - {tipo: "texto", etiqueta: "Seguridad", titulo: "Siempre con LED", texto: "Nuestros faroles van con velas LED: dan la misma luz cálida y no hay riesgo con el plástico."}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Un pueblito para regalar", texto: "Tres casitas de colores en una caja son un regalo lindo para la abuela o la profe."}
+
+  - fecha: 2026-12-12
+    reel: {gancho: "Tu mesa de Nochebuena, lista", beneficios: ["4 servilleteros tejidos", "Estrella dorada al frente", "En rojo, crema o verde"], color: "rojo", angulo: 20}
+    post:
+      producto: servilleteros-tejidos-x4
+      caption: |
+        El detalle que hace que la mesa de Nochebuena se vea de revista 🍽️
+
+        Pack de 4 servilleteros con textura de punto y una estrella dorada al frente. Combinan con el resto de nuestra línea tejida y se guardan para el año que viene.
+
+        En rojo, crema o verde.
+        #mesanavideña #nochebuena #navidad2026 #decoracionnavideña
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "La mesa, de fiesta", subtitulo: "Servilleteros tejidos x4", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Un detalle en cada plato", subtitulo: "Servilleteros tejidos (x4)", etiqueta: "Diseño propio", sellos: ["Pack de 4", "Estrella dorada", "A pedido"]}
+        - {tipo: "pasos", titulo: "Armá tu mesa", pasos: ["Doblá la servilleta en rollo", "Pasala por el servilletero", "Apoyala sobre cada plato"], tono: "crema"}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "los servilleteros"}
+    historias:
+      - {tipo: "hero", producto: "servilleteros-tejidos-x4", etiqueta: "Nuevo", titulo: "Servilleteros", subtitulo: "Pack de 4"}
+      - {tipo: "texto", etiqueta: "Idea de deco", titulo: "Dos colores", texto: "Alterná servilleteros rojos y crema en la mesa: queda prolija y festiva sin recargar."}
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "¿Son muchos?", texto: "Si en tu mesa son 8 o 12, pedí 2 o 3 packs. Escribinos por DM."}
+
+  - fecha: 2026-12-13
+    post:
+      producto: duende-tejido-para-el-arbol
+      caption: |
+        Llegó el ayudante de Papá Noel 🧝
+
+        Duende de 10 cm con gorro y textura tejida, con argolla para colgarlo del arbolito o sentarlo en la repisa. Hace juego con el reno, el gnomo y el osito tejidos.
+
+        En verde, rojo o crema.
+        #duendenavideño #adornonavideño #navidad2026 #deconavidad
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó el duende", subtitulo: "Tejido, para el árbol", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "El ayudante de Papá Noel", subtitulo: "Duende tejido · 10 cm", etiqueta: "Nuevo", sellos: ["Textura tejida", "Con argolla", "A pedido"]}
+        - {tipo: "colores"}
+        - {tipo: "medidas"}
+        - {tipo: "cta_producto", nombre_corto: "el duende tejido"}
+    historias:
+      - {tipo: "hero", producto: "duende-tejido-para-el-arbol", etiqueta: "Nuevo", titulo: "Duende tejido", subtitulo: "Para el arbolito"}
+      - {tipo: "texto", etiqueta: "¿Sabías que...?", titulo: "Los duendes de Navidad", texto: "Según la tradición, los duendes ayudan a Papá Noel a fabricar los regalos en el Polo Norte."}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Familia tejida", texto: "Reno, gnomo, osito y duende: armá una familia tejida para el arbolito. Escribinos por DM."}
+
+  - fecha: 2026-12-14
+    post:
+      producto: reno-rupert
+      caption: |
+        Rupert ya está listo para la Navidad 🦌
+
+        Un renito sentado, con gorrito y líneas suaves. Chiquito y liviano: ideal para el amigo invisible, para sumar a un regalo o para la repisa.
+
+        En marrón, crema o rojo.
+        #renonavideño #amigoinvisible #navidad2026 #regalonavideño
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Rupert, el reno", subtitulo: "Para regalar", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Un renito para regalar", subtitulo: "Reno Rupert", etiqueta: "Nuevo"}
+        - {tipo: "colores"}
+        - {tipo: "medidas"}
+        - {tipo: "cta_producto", nombre_corto: "el reno Rupert"}
+    historias:
+      - {tipo: "hero", producto: "reno-rupert", etiqueta: "Nuevo", titulo: "Reno Rupert", subtitulo: "Chiquito y simpático"}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Amigo invisible", texto: "¿Presupuesto chico? Un renito es un regalo simpático que siempre queda bien."}
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Pedí con tiempo", texto: "Encargá antes del 18/12 para tenerlo en Navidad. Escribinos por DM."}
+
+  - fecha: 2026-12-15
+    post:
+      caption: |
+        Últimos días para encargar tu deco de Navidad 🎄
+
+        Imprimimos todo a pedido. Si lo querés para el 24, escribinos antes del jueves 18/12 y coordinamos la entrega.
+
+        Mirá todo en la tienda (link en la bio) o escribinos por DM ✨
+        #navidad2026 #decoracionnavideña #regalosnavideños #impresion3d
+      slides:
+        - {tipo: "info", titulo: "Últimos días para Navidad", items: ["Pedí antes del 18/12", "Imprimimos a pedido", "Coordinamos la entrega"]}
+        - {tipo: "info", titulo: "Cómo pedir", items: ["Elegí en la tienda (link en la bio)", "Escribinos por DM con el color", "Te confirmamos la fecha de entrega"]}
+        - {tipo: "info", titulo: "Ideas de último momento", items: ["Adornos tejidos para el árbol", "Faroles con vela LED", "Detalles para la mesa"]}
+        - {tipo: "cta", nombre_corto: "tu deco de Navidad"}
+    historias:
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Cuenta regresiva", texto: "Quedan pocos días para encargar con entrega antes de Nochebuena. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Tienda online", titulo: "Todo en un lugar", texto: "Mirá todos los productos con fotos y precios en impronta3d.github.io (link en la bio)."}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Amigo invisible", texto: "Adornos tejidos, faroles y portavelas: regalos lindos para cualquier presupuesto."}
+
+  - fecha: 2026-12-16
+    post:
+      caption: |
+        Regalos de Navidad por presupuesto 🎁
+
+        🎄 Hasta $5.000: reno Rupert, bola tejida para el árbol.
+        🎄 Hasta $10.000: gnomo, osito o duende tejidos, campana, portavela.
+        🎄 Para lucirse: porta pan dulce de Papá Noel, muñeco de nieve, farol árbol.
+
+        Todo impreso a pedido. Escribinos por DM ✨
+        #regalosnavideños #amigoinvisible #navidad2026 #decoracionnavideña
+      slides:
+        - {tipo: "info", titulo: "Regalos por presupuesto", items: ["Detalles chicos", "Adornos tejidos", "Para lucirse"]}
+        - {tipo: "info", titulo: "Detalles chicos", items: ["Reno Rupert", "Bola tejida para el árbol", "Ideal para el amigo invisible"]}
+        - {tipo: "info", titulo: "Adornos tejidos", items: ["Gnomo, osito y duende", "Campana tejida", "Portavela tejido"]}
+        - {tipo: "info", titulo: "Para lucirse", items: ["Porta pan dulce Papá Noel", "Muñeco de nieve tejido", "Farol árbol con estrellas"]}
+        - {tipo: "cta", nombre_corto: "tu regalo de Navidad"}
+    historias:
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "Pedí antes del 18/12", texto: "Así te llega antes de Nochebuena. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Empresas", titulo: "Regalos de fin de año", texto: "Hacemos regalos navideños por cantidad para empresas. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Impronta 3D", titulo: "Hecho a pedido", texto: "Cada pieza se imprime en 3D para vos, en el color que elijas."}
