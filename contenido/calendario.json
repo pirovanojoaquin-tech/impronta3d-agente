@@ -1264,5 +1264,370 @@
     "estado": "publicado",
     "ig_media_id": "18077512703753671",
     "publicado_en": "2026-11-23T20:43:04-03:00"
+  },
+  {
+    "id": "2026-12-10-historia-1",
+    "fecha": "2026-12-10",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": "muneco-de-nieve-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-10/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-post",
+    "fecha": "2026-12-10",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": "muneco-de-nieve-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-10/post-1.jpg",
+      "contenido/media/2026-12-10/post-2.jpg",
+      "contenido/media/2026-12-10/post-3.jpg",
+      "contenido/media/2026-12-10/post-4.jpg",
+      "contenido/media/2026-12-10/post-5.jpg"
+    ],
+    "caption": "Este año el muñeco de nieve vive adentro de casa ⛄\n\nTextura tejida, galera negra, bufanda y nariz rojas. Queda precioso en la repisa, en la mesa de Navidad o en la entrada, y a los chicos les encanta.\n\nDiseño exclusivo Impronta 3D, impreso en 3 colores ✨\n#munecodenieve #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-historia-2",
+    "fecha": "2026-12-10",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-reel",
+    "fecha": "2026-12-10",
+    "hora": "19:00",
+    "tipo": "REEL",
+    "producto": "muneco-de-nieve-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-10/reel.mp4"
+    ],
+    "caption": "Este año el muñeco de nieve vive adentro de casa ⛄\n\nTextura tejida, galera negra, bufanda y nariz rojas. Queda precioso en la repisa, en la mesa de Navidad o en la entrada, y a los chicos les encanta.\n\nDiseño exclusivo Impronta 3D, impreso en 3 colores ✨\n#munecodenieve #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-historia-3",
+    "fecha": "2026-12-10",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-11-historia-1",
+    "fecha": "2026-12-11",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": "casita-farol-nevada",
+    "imagenes": [
+      "contenido/media/2026-12-11/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-11-post",
+    "fecha": "2026-12-11",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": "casita-farol-nevada",
+    "imagenes": [
+      "contenido/media/2026-12-11/post-1.jpg",
+      "contenido/media/2026-12-11/post-2.jpg",
+      "contenido/media/2026-12-11/post-3.jpg",
+      "contenido/media/2026-12-11/post-4.jpg",
+      "contenido/media/2026-12-11/post-5.jpg"
+    ],
+    "caption": "Una casita con la luz prendida, como en los cuentos de Navidad 🏠✨\n\nTecho nevado y ventanas caladas: le ponés una vela LED adentro y la luz sale por las ventanas y la puerta. Con varias armás un pueblito en la repisa.\n\nDiseño exclusivo Impronta 3D.\n#casitasnavideñas #pueblitonavideño #navidad2026 #decoracionnavideña\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-11-historia-2",
+    "fecha": "2026-12-11",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-11/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-11-historia-3",
+    "fecha": "2026-12-11",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-11/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-12-historia-1",
+    "fecha": "2026-12-12",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": "servilleteros-tejidos-x4",
+    "imagenes": [
+      "contenido/media/2026-12-12/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-12-post",
+    "fecha": "2026-12-12",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": "servilleteros-tejidos-x4",
+    "imagenes": [
+      "contenido/media/2026-12-12/post-1.jpg",
+      "contenido/media/2026-12-12/post-2.jpg",
+      "contenido/media/2026-12-12/post-3.jpg",
+      "contenido/media/2026-12-12/post-4.jpg",
+      "contenido/media/2026-12-12/post-5.jpg"
+    ],
+    "caption": "El detalle que hace que la mesa de Nochebuena se vea de revista 🍽️\n\nPack de 4 servilleteros con textura de punto y una estrella dorada al frente. Combinan con el resto de nuestra línea tejida y se guardan para el año que viene.\n\nEn rojo, crema o verde.\n#mesanavideña #nochebuena #navidad2026 #decoracionnavideña\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-12-historia-2",
+    "fecha": "2026-12-12",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-12/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-12-reel",
+    "fecha": "2026-12-12",
+    "hora": "19:00",
+    "tipo": "REEL",
+    "producto": "servilleteros-tejidos-x4",
+    "imagenes": [
+      "contenido/media/2026-12-12/reel.mp4"
+    ],
+    "caption": "El detalle que hace que la mesa de Nochebuena se vea de revista 🍽️\n\nPack de 4 servilleteros con textura de punto y una estrella dorada al frente. Combinan con el resto de nuestra línea tejida y se guardan para el año que viene.\n\nEn rojo, crema o verde.\n#mesanavideña #nochebuena #navidad2026 #decoracionnavideña\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-12-historia-3",
+    "fecha": "2026-12-12",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-12/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-13-historia-1",
+    "fecha": "2026-12-13",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-13/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-13-post",
+    "fecha": "2026-12-13",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-13/post-1.jpg",
+      "contenido/media/2026-12-13/post-2.jpg",
+      "contenido/media/2026-12-13/post-3.jpg",
+      "contenido/media/2026-12-13/post-4.jpg",
+      "contenido/media/2026-12-13/post-5.jpg"
+    ],
+    "caption": "Cómo armar un arbolito con estilo nórdico 🌲\n\n1️⃣ Pocos colores: crema, blanco y madera, con un toque de rojo.\n2️⃣ Texturas: adornos tejidos, piñas y cintas de arpillera.\n3️⃣ Luces cálidas: guirnalda de luz amarilla, nunca blanca fría.\n\nGuardalo para cuando armes el tuyo 📌\n#arbolitodenavidad #decoracionnavideña #navidad2026 #deconordica\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-13-historia-2",
+    "fecha": "2026-12-13",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-13/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-13-historia-3",
+    "fecha": "2026-12-13",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-13/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-14-historia-1",
+    "fecha": "2026-12-14",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-14/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-14-post",
+    "fecha": "2026-12-14",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-14/post-1.jpg",
+      "contenido/media/2026-12-14/post-2.jpg",
+      "contenido/media/2026-12-14/post-3.jpg",
+      "contenido/media/2026-12-14/post-4.jpg"
+    ],
+    "caption": "¿Por qué nuestra deco es impresa en 3D? 🎄\n\nPorque podemos hacer diseños que no existen en las tiendas, en el color que quieras y con nombres. Cada pieza se imprime a pedido, capa por capa.\n\nY no se rompe si se cae del arbolito 😉\n#impresion3d #decoracionnavideña #navidad2026 #hechoamano\n#navidad #decoracion #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-14-historia-2",
+    "fecha": "2026-12-14",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-14/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-14-historia-3",
+    "fecha": "2026-12-14",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-14/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-15-historia-1",
+    "fecha": "2026-12-15",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-15/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-15-post",
+    "fecha": "2026-12-15",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-15/post-1.jpg",
+      "contenido/media/2026-12-15/post-2.jpg",
+      "contenido/media/2026-12-15/post-3.jpg",
+      "contenido/media/2026-12-15/post-4.jpg"
+    ],
+    "caption": "Últimos días para encargar tu deco de Navidad 🎄\n\nImprimimos todo a pedido. Si lo querés para el 24, escribinos antes del jueves 18/12 y coordinamos la entrega.\n\nMirá todo en la tienda (link en la bio) o escribinos por DM ✨\n#navidad2026 #decoracionnavideña #regalosnavideños #impresion3d\n#navidad #decoracion #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-15-historia-2",
+    "fecha": "2026-12-15",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-15/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-15-historia-3",
+    "fecha": "2026-12-15",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-15/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-16-historia-1",
+    "fecha": "2026-12-16",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-16/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-16-post",
+    "fecha": "2026-12-16",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-16/post-1.jpg",
+      "contenido/media/2026-12-16/post-2.jpg",
+      "contenido/media/2026-12-16/post-3.jpg",
+      "contenido/media/2026-12-16/post-4.jpg",
+      "contenido/media/2026-12-16/post-5.jpg"
+    ],
+    "caption": "Regalos de Navidad por presupuesto 🎁\n\n🎄 Hasta $5.000: copo de nieve colgante, adorno de árbol con nombre, estrella para la punta.\n🎄 Hasta $10.000: campana, portavela, bola, gnomo u osito tejidos.\n🎄 Para lucirse: porta pan dulce de Papá Noel, muñeco de nieve, farol árbol con estrellas.\n\nTodo impreso a pedido. Escribinos por DM ✨\n#regalosnavideños #amigoinvisible #navidad2026 #decoracionnavideña\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-16-historia-2",
+    "fecha": "2026-12-16",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-16/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-16-historia-3",
+    "fecha": "2026-12-16",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-16/historia-3.jpg"
+    ],
+    "estado": "pendiente"
   }
 ]
