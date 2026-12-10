@@ -1279,6 +1279,17 @@
     "publicado_en": "2026-12-10T10:12:56-03:00"
   },
   {
+    "id": "2026-12-10-reales-historia-1",
+    "fecha": "2026-12-10",
+    "hora": "11:45",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/reales-historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
     "id": "2026-12-10-post",
     "fecha": "2026-12-10",
     "hora": "12:30",
@@ -1295,6 +1306,31 @@
     "estado": "pendiente"
   },
   {
+    "id": "2026-12-10-reales",
+    "fecha": "2026-12-10",
+    "hora": "14:00",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/reales-1.jpg",
+      "contenido/media/2026-12-10/reales-2.jpg",
+      "contenido/media/2026-12-10/reales-3.jpg"
+    ],
+    "caption": "Recién salidos de nuestro taller ✨ Estas son fotos reales, sin filtros: así quedan en casa.\n\n🦌 Reno tejido: textura de punto, astas enormes y una carita que enamora.\n🎄 Arbolitos espiral: un grande y un chico, con pliegues que juegan con la luz y su estrella en la punta.\n🎁 Adornos calados para colgar: regalo, arbolito, casita nevada y copo de nieve.\n\nTodo en blanco, para una Navidad cálida y nórdica. Impreso en 3D por nosotros, pieza por pieza.\n\n¿Te gusta alguno? Escribinos por DM 💌\n#navidad2026 #decoracionnavideña #deconavidad #navidadnordica #renonavideño\n#arboldenavidad #adornosnavideños #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-reales-historia-2",
+    "fecha": "2026-12-10",
+    "hora": "15:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/reales-historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
     "id": "2026-12-10-historia-2",
     "fecha": "2026-12-10",
     "hora": "16:00",
@@ -1302,6 +1338,17 @@
     "producto": null,
     "imagenes": [
       "contenido/media/2026-12-10/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-10-reales-historia-3",
+    "fecha": "2026-12-10",
+    "hora": "18:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-10/reales-historia-3.jpg"
     ],
     "estado": "pendiente"
   },
