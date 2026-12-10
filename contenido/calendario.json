@@ -1347,7 +1347,9 @@
     "imagenes": [
       "contenido/media/2026-12-10/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "publicado",
+    "ig_media_id": "18348204586279066",
+    "publicado_en": "2026-12-10T16:12:57-03:00"
   },
   {
     "id": "2026-12-10-reales-historia-3",
