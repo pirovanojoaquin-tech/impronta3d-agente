@@ -43,7 +43,13 @@ def categoria(slug, info):
     return next(c for c, claves in CATEGORIAS if any(k in slug for k in claves))
 
 
-def webp(origen, destino, ancho):
+def webp(origen, destino, ancho, real=False):
+    if real:  # foto real del dueño (sin fondo transparente): va tal cual, sin recorte ni sombra
+        im = Image.open(origen).convert("RGB")
+        im.thumbnail((ancho, ancho), Image.LANCZOS)
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        im.save(destino, "WEBP", quality=82, method=6)
+        return
     im = recortar(origen)
     # sombra más suave que en Instagram: en la web, sobre fondo claro, se ve como mancha
     alfa = im.getchannel("A").point(lambda v: v if v > 200 else int(v * 0.5))
@@ -82,12 +88,13 @@ def productos(salida):
         if slug.startswith("_") or not (png / "hero.png").exists():
             continue
         p = ml.get(slug, {})
-        if slug not in ya_salieron and p.get("estado") != "publicado":
-            continue  # todavía no se estrenó en Instagram
         info = yaml.safe_load(info_yaml.read_text(encoding="utf-8"))
+        real = bool(info.get("fotos_reales"))  # productos que el dueño imprimió y fotografió: van directo a la web
+        if slug not in ya_salieron and p.get("estado") != "publicado" and not real:
+            continue  # todavía no se estrenó en Instagram
         colores = [c for c in (info.get("colores_png") or []) if (png / f"{c}.png").exists()]
         for c in colores:
-            webp(png / f"{c}.png", salida / "img" / slug / f"{c}.webp", 720)
+            webp(png / f"{c}.png", salida / "img" / slug / f"{c}.webp", 720, real)
         en_ml = p.get("estado") == "publicado" and p.get("link")
         fila = next((x for x in p.get("calculo", []) if x["pack"] == p.get("pack")), None)
         nuevo = ultimo is not None and aprobados.get(slug) == ultimo
@@ -98,7 +105,9 @@ def productos(salida):
             "propio": info.get("origen") == "propio", "nuevo": nuevo,
             "ml": p.get("link") if en_ml else None,
             "pack": p.get("pack") if en_ml else None,
-            "precio": precio(fila["precio"]) if en_ml and fila else None,
+            "precio": precio(fila["precio"]) if en_ml and fila else (precio(info["precio"]) if real and info.get("precio") else None),
+            "precio_detalle": info.get("precio_detalle") if real else None,
+            "real": real,
         })
     # primero lo que se puede comprar en Mercado Libre, después lo nuevo
     lista.sort(key=lambda x: (x["ml"] is None, not x["nuevo"], x["nombre"]))

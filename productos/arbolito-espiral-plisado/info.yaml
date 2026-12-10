@@ -1,0 +1,22 @@
+nombre: Arbolito espiral plisado
+descripcion: Arbolito de Navidad plisado con una cinta en espiral que lo rodea hasta
+  la estrella de la punta. De líneas modernas, queda precioso en la mesa, una repisa
+  o como centro de mesa.
+personalizable: Blanco
+precio: 28200
+precio_detalle: Unidad (tamaño grande)
+gramos: 235
+colores:
+- blanco
+destacado: false
+notas: Fotos reales del dueño (10/12/2026). Precio = gramos de MakerWorld x $40/g
+  x 3.
+fotos_reales: true
+origen: makerworld
+makerworld_id: 3518594
+url: https://makerworld.com/es/models/3518594
+autor: Filamentflow28
+licencia: Standard Digital File License
+modelo_makerworld: Eleganter Spiral-Weihnachtsbaum mit Stern
+colores_png:
+- blanco

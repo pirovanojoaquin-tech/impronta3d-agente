@@ -97,6 +97,7 @@ h2 { font-size: clamp(30px, 4vw, 46px); letter-spacing: -.03em; line-height: 1.0
 .foto img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; transition: transform .25s ease-out, opacity .3s;
   filter: drop-shadow(0 18px 18px rgba(1, 39, 28, .22)); will-change: transform; }
 .foto img.cambiando { opacity: 0; }
+.foto img.real { inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .insignias { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; z-index: 2; }
 .insignia { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px;
   background: var(--verde); color: #fff; }
@@ -210,7 +211,7 @@ const $ = s => document.querySelector(s);
 
 // ---- vitrina de la portada: los productos van rotando ----
 const vitrina = $("#vitrina"), vitrinaNombre = $("#vitrina-nombre");
-const fotosVitrina = PRODUCTOS.filter(p => p.colores.length).map(p => {
+const fotosVitrina = PRODUCTOS.filter(p => p.colores.length && !p.real).map(p => {
   const img = new Image();
   img.src = `img/${p.slug}/${p.colores[0].nombre}.webp`; img.alt = p.nombre; img.dataset.nombre = p.nombre;
   vitrina.insertBefore(img, vitrinaNombre); return img;
@@ -247,11 +248,11 @@ $("#grilla").innerHTML = PRODUCTOS.map(p => {
   const boton = p.ml
     ? `<a class="boton ml chico" href="${esc(p.ml)}" target="_blank" rel="noopener">Comprar en Mercado Libre</a>`
     : `<a class="boton principal chico" href="${DM}" target="_blank" rel="noopener">Pedir por DM</a>`;
-  const precio = p.ml && p.precio ? `<span class="precio">${p.precio}<small>${p.pack > 1 ? "Pack x" + p.pack : "Unidad"}</small></span>`
+  const precio = p.precio ? `<span class="precio">${p.precio}<small>${p.precio_detalle ? esc(p.precio_detalle) : p.pack > 1 ? "Pack x" + p.pack : "Unidad"}</small></span>`
                                   : `<span class="precio"><small>A pedido · 10 colores</small></span>`;
   return `<article class="tarjeta" data-c="${esc(p.categoria)}">
     <div class="foto"><div class="insignias">${insignias}</div>
-      <img src="img/${p.slug}/${c0}.webp" alt="${esc(p.nombre)}" loading="lazy" data-slug="${p.slug}"></div>
+      <img${p.real ? ' class="real"' : ""} src="img/${p.slug}/${c0}.webp" alt="${esc(p.nombre)}" loading="lazy" data-slug="${p.slug}"></div>
     <div class="cuerpo">
       <h3>${esc(p.nombre)}</h3><p>${esc(p.descripcion)}</p>
       <div class="colores">${p.colores.map((c, i) =>

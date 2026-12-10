@@ -1,0 +1,21 @@
+nombre: Reno tejido sentado
+descripcion: Reno sentado con textura de punto, como un muñeco tejido a mano, de astas
+  grandes y nariz redonda. Ideal para la repisa, la mesa de Navidad o para regalar.
+personalizable: Blanco
+precio: 7500
+precio_detalle: Unidad
+gramos: 62
+colores:
+- blanco
+destacado: false
+notas: Fotos reales del dueño (10/12/2026). Precio = gramos de MakerWorld x $40/g
+  x 3.
+fotos_reales: true
+origen: makerworld
+makerworld_id: 2075528
+url: https://makerworld.com/es/models/2075528
+autor: Sculturissimo3D
+licencia: Standard Digital File License
+modelo_makerworld: Knitted Reindeer Figurine – Cozy Christmas Decor
+colores_png:
+- blanco
