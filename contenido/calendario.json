@@ -1615,7 +1615,9 @@
     "imagenes": [
       "contenido/media/2026-12-14/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "publicado",
+    "ig_media_id": "18144666991623972",
+    "publicado_en": "2026-12-14T16:13:22-03:00"
   },
   {
     "id": "2026-12-14-historia-3",
