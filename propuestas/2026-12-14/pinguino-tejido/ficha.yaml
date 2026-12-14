@@ -25,13 +25,13 @@ piezas:
   color: dorado
 - archivo: acento3.stl
   ruta: disenos/pinguino-tejido/acento3.stl
-  gramos: 5.1
+  gramos: 13.4
   color: rojo
-gramos: 95.7
-tiempo_min: 317
-tiempo: 5 h 17 min
-costo_filamento: 3827
-precio: 11500
+gramos: 104.0
+tiempo_min: 334
+tiempo: 5 h 34 min
+costo_filamento: 4160
+precio: 12500
 material: PLA
 colores_render:
 - negro
