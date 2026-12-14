@@ -1,0 +1,41 @@
+nombre: Pingüino tejido
+descripcion: Pingüino de 12 cm con textura de punto, panza y carita blancas, bufanda
+  roja y pico dorado. Para la repisa, la mesa de Navidad o para regalar; a los chicos
+  les encanta.
+personalizable: Color del cuerpo a elección (negro, azul o gris)
+precio: 12500
+gramos: 104.0
+tiempo: 5 h 34 min
+colores:
+- negro
+- azul
+- gris
+destacado: false
+notas: null
+origen: propio
+diseno: pinguino-tejido
+inspiracion: Los muñecos tejidos de la deco navideña nórdica "cozy". Diseño propio
+  en 4 colores (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/pinguino-tejido/cuerpo.stl
+  gramos: 83.0
+- archivo: acento.stl
+  ruta: disenos/pinguino-tejido/acento.stl
+  gramos: 6.3
+  color: blanco
+- archivo: acento2.stl
+  ruta: disenos/pinguino-tejido/acento2.stl
+  gramos: 1.3
+  color: dorado
+- archivo: acento3.stl
+  ruta: disenos/pinguino-tejido/acento3.stl
+  gramos: 13.4
+  color: rojo
+escala: null
+reel: true
+ml_titulo: Pingüino Navideño Tejido Adorno Navidad Figura Decoración
