@@ -1,0 +1,6 @@
+nombre: Corona navideña tejida
+descripcion: Corona de 16 cm con textura de punto, como tejida a mano, con moño y bayas rojas. Para colgar en la puerta o la pared, o apoyada en la mesa con una vela en el medio.
+inspiracion: Las coronas de Navidad tejidas de la deco nórdica "cozy". Diseño propio en 2 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: acento.scad, color: rojo}

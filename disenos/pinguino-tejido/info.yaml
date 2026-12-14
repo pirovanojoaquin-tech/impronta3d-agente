@@ -1,0 +1,8 @@
+nombre: Pingüino tejido
+descripcion: Pingüino de 12 cm con textura de punto, panza y carita blancas, bufanda roja y pico dorado. Para la repisa, la mesa de Navidad o para regalar; a los chicos les encanta.
+inspiracion: Los muñecos tejidos de la deco navideña nórdica "cozy". Diseño propio en 4 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: acento.scad, color: blanco}
+  - {archivo: acento2.scad, color: dorado}
+  - {archivo: acento3.scad, color: rojo}
