@@ -13,3 +13,24 @@ difference() {
     }
     cuerpo_liso(e);
 }
+
+// Gorrito con pompón (rojo): tapa la coronilla. Se le resta la carita blanca para que no se pisen.
+difference() {
+    union() {
+zg = zh + 11;
+difference() {
+    intersection() {
+        translate([0, 0, zh]) sphere(r = Rh + relieve_max + 2.6, $fn = 96);
+        translate([0, 0, zg]) cylinder(r = 60, h = 60);
+    }
+    translate([0, 0, zh]) sphere(r = Rh + relieve_max + 0.2, $fn = 96);
+}
+// doblez del gorro (banda) y pompón
+translate([0, 0, zg]) difference() {
+    cylinder(r1 = r_cabeza(zg) + relieve_max + 3.6, r2 = r_cabeza(zg + 4) + relieve_max + 3.6, h = 4, $fn = 96);
+    translate([0, 0, -zg]) cuerpo_liso(relieve_max + 0.2);
+}
+translate([0, 0, zh + Rh + 6]) sphere(r = 7.5, $fn = 48);
+    }
+    import("acento.stl");
+}
