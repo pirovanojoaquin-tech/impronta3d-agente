@@ -39,3 +39,14 @@ piezas:
 escala: null
 reel: true
 ml_titulo: Pingüino Navideño Tejido Adorno Navidad Figura Decoración
+medidas_mm:
+  largo: 78
+  ancho: 75
+  alto: 123
+colores_png:
+- negro
+- azul
+- gris
+- blanco
+- rojo
+- verde

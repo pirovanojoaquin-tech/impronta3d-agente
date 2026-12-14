@@ -31,3 +31,14 @@ piezas:
 escala: null
 reel: true
 ml_titulo: Corona Navideña Tejida Decoración Navidad Puerta Moño Rojo
+medidas_mm:
+  largo: 184
+  ancho: 163
+  alto: 21
+colores_png:
+- verde
+- crema
+- blanco
+- negro
+- rojo
+- azul
