@@ -1,0 +1,40 @@
+nombre: Corona navideña tejida
+descripcion: Corona de 16 cm con textura de punto, como tejida a mano, con moño y
+  bayas rojas. Para colgar en la puerta o la pared, o apoyada en la mesa con una vela
+  en el medio.
+inspiracion: Las coronas de Navidad tejidas de la deco nórdica "cozy". Diseño propio
+  en 2 colores (AMS).
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: corona-navidena-tejida
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/corona-navidena-tejida/cuerpo.stl
+  gramos: 84.3
+- archivo: acento.stl
+  ruta: disenos/corona-navidena-tejida/acento.stl
+  gramos: 15.7
+  color: rojo
+gramos: 100.0
+tiempo_min: 346
+tiempo: 5 h 46 min
+costo_filamento: 4001
+precio: 12100
+material: PLA
+colores_render:
+- verde
+- crema
+- blanco
+fotos:
+- archivo: 1.jpg
+  color: verde
+- archivo: 2.jpg
+  color: crema
+- archivo: 3.jpg
+  color: blanco
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.

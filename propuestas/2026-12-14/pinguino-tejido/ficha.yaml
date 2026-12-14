@@ -1,0 +1,48 @@
+nombre: Pingüino tejido
+descripcion: Pingüino de 12 cm con textura de punto, panza y carita blancas, bufanda
+  roja y pico dorado. Para la repisa, la mesa de Navidad o para regalar; a los chicos
+  les encanta.
+inspiracion: Los muñecos tejidos de la deco navideña nórdica "cozy". Diseño propio
+  en 4 colores (AMS).
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: pinguino-tejido
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/pinguino-tejido/cuerpo.stl
+  gramos: 83.0
+- archivo: acento.stl
+  ruta: disenos/pinguino-tejido/acento.stl
+  gramos: 6.3
+  color: blanco
+- archivo: acento2.stl
+  ruta: disenos/pinguino-tejido/acento2.stl
+  gramos: 1.3
+  color: dorado
+- archivo: acento3.stl
+  ruta: disenos/pinguino-tejido/acento3.stl
+  gramos: 5.1
+  color: rojo
+gramos: 95.7
+tiempo_min: 317
+tiempo: 5 h 17 min
+costo_filamento: 3827
+precio: 11500
+material: PLA
+colores_render:
+- negro
+- azul
+- gris
+fotos:
+- archivo: 1.jpg
+  color: negro
+- archivo: 2.jpg
+  color: azul
+- archivo: 3.jpg
+  color: gris
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.
