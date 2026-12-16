@@ -1,0 +1,143 @@
+# Semana del 17 al 23/12/2026 (modo automático): 2 productos nuevos con imagen en uso y reel
+# (pingüino tejido y corona navideña tejida) y 5 posts generales: Reyes, mesa de Navidad, Año Nuevo y saludo.
+dias:
+  - fecha: 2026-12-17
+    reel: {gancho: "Un pingüino que parece tejido a mano", beneficios: ["Gorrito y bufanda rojos", "Textura de lana, impreso en 3D", "Diseño propio Impronta 3D"], color: "negro", angulo: 10}
+    post:
+      producto: pinguino-tejido
+      caption: |
+        Llegó el invitado más tierno de la Navidad 🐧
+
+        Pingüino de 12 cm con textura de punto, panza y carita blancas, gorrito y bufanda rojos y pico dorado. Queda precioso en la repisa, en la mesa navideña o al lado del arbolito, y es un regalo que encanta a grandes y chicos.
+
+        Diseño exclusivo Impronta 3D, en 4 colores ✨
+        #pinguino #decoracionnavideña #navidad2026 #deconavidad
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó el pingüino tejido", subtitulo: "Con gorrito y bufanda", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Parece de lana", subtitulo: "Pingüino tejido · 12 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
+        - {tipo: "colores"}
+        - {tipo: "medidas"}
+        - {tipo: "cta_producto", nombre_corto: "el pingüino tejido"}
+    historias:
+      - {tipo: "hero", producto: "pinguino-tejido", etiqueta: "Nuevo", titulo: "Pingüino tejido", subtitulo: "Con gorrito y bufanda"}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Para los más chicos", texto: "Un pingüino tejido es el regalo perfecto para el arbolito de los chicos. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Reyes", titulo: "¿No llegás al 24?", texto: "Regalá deco para Reyes: imprimimos a pedido y lo tenés antes del 6/1."}
+
+  - fecha: 2026-12-18
+    reel: {gancho: "La corona que parece tejida", beneficios: ["Moño y bayas rojas", "Para la puerta o la mesa", "Diseño propio Impronta 3D"], color: "verde", angulo: 40}
+    post:
+      producto: corona-navidena-tejida
+      caption: |
+        La bienvenida más cálida empieza en la puerta 🎄
+
+        Corona de 16 cm con textura de punto, como tejida a mano, con moño y bayas rojas. Colgala en la puerta o la pared, o apoyala en la mesa con una vela en el medio.
+
+        Diseño exclusivo Impronta 3D, en verde, crema o blanco ✨
+        #coronanavideña #decoracionnavideña #navidad2026 #deconavidad
+      slides:
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Una corona tejida", subtitulo: "Para la puerta o la mesa", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Cálida y artesanal", subtitulo: "Corona navideña tejida · 16 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "Moño rojo", "A pedido"]}
+        - {tipo: "colores"}
+        - {tipo: "medidas"}
+        - {tipo: "cta_producto", nombre_corto: "la corona tejida"}
+    historias:
+      - {tipo: "hero", producto: "corona-navidena-tejida", etiqueta: "Nuevo", titulo: "Corona tejida", subtitulo: "Con moño y bayas"}
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Centro de mesa", texto: "Apoyá la corona en la mesa con una vela LED en el medio: un centro de mesa listo en un minuto."}
+      - {tipo: "texto", etiqueta: "Tienda online", titulo: "Todo en un lugar", texto: "Mirá todos los productos con fotos en nuestra tienda online (link en la bio)."}
+
+  - fecha: 2026-12-19
+    post:
+      caption: |
+        ¿No llegaste con los regalos? Regalá deco para Reyes 👑✨
+
+        Imprimimos todo a pedido. Si lo encargás esta semana, lo tenés antes del 6 de enero.
+
+        Figuras tejidas, faroles con vela LED y adornos para el árbol: escribinos por DM y te ayudamos a elegir.
+        #reyes #regalos #decoracion #impronta3d
+      slides:
+        - {tipo: "info", titulo: "Regalá deco para Reyes", items: ["Imprimimos a pedido", "En el color que elijas", "Llega antes del 6/1"]}
+        - {tipo: "info", titulo: "Ideas", items: ["Figuras tejidas: reno, osito, pingüino", "Faroles con vela LED", "Adornos con nombre"]}
+        - {tipo: "cta", nombre_corto: "un regalo para Reyes"}
+    historias:
+      - {tipo: "texto", etiqueta: "Reyes", titulo: "Todavía estás a tiempo", texto: "Encargá esta semana y lo tenés antes del 6/1. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Con su nombre", texto: "Los adornos con nombre son el regalo más personal: uno por cada integrante de la familia."}
+      - {tipo: "texto", etiqueta: "Impresión 3D", titulo: "Hecho a pedido", texto: "Cada pieza se imprime cuando la pedís, en el color que elegís."}
+
+  - fecha: 2026-12-20
+    post:
+      caption: |
+        Tu mesa de Nochebuena en 3 pasos 🕯️🎄
+
+        1️⃣ Un centro: una corona con una vela LED en el medio, o un farol.
+        2️⃣ Detalles en cada lugar: servilleteros o un adornito con el nombre de cada invitado.
+        3️⃣ Luz cálida: velas LED y guirnaldas, nada de luces frías.
+
+        Guardalo para armar tu mesa 📌
+        #mesanavideña #nochebuena #decoracionnavideña #deconavidad
+      slides:
+        - {tipo: "info", titulo: "Tu mesa de Nochebuena", items: ["Un centro de mesa", "Detalles en cada lugar", "Luz cálida"]}
+        - {tipo: "info", titulo: "1. El centro", items: ["Corona con una vela LED", "O un farol con estrellas", "Bajo, para verse las caras"]}
+        - {tipo: "info", titulo: "2. Cada lugar", items: ["Servilleteros tejidos", "Un adorno con el nombre", "Que se lo lleven de recuerdo"]}
+        - {tipo: "info", titulo: "3. Luz cálida", items: ["Velas LED", "Guirnaldas de luz cálida", "Apagá la luz de techo"]}
+        - {tipo: "cta", nombre_corto: "tu mesa navideña"}
+    historias:
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Nombres en la mesa", texto: "Un adorno con el nombre de cada invitado sirve de tarjeta y de recuerdo."}
+      - {tipo: "texto", etiqueta: "Seguridad", titulo: "Siempre vela LED", texto: "En nuestros faroles y portavelas usá velas LED: dan la misma luz cálida y son seguras."}
+      - {tipo: "texto", etiqueta: "Pregunta", titulo: "¿Cómo es tu mesa?", texto: "¿Clásica en rojo y verde o nórdica en blanco? Contanos por DM."}
+
+  - fecha: 2026-12-21
+    post:
+      caption: |
+        Tu deco impresa en 3D te acompaña muchas Navidades si la cuidás así ✨
+
+        🌞 Lejos del sol directo y de fuentes de calor.
+        🕯️ En faroles y portavelas, siempre vela LED.
+        🧽 Limpiala con un paño seco o apenas húmedo.
+        📦 Al guardarla, envolvela en papel y en una caja.
+
+        Guardalo para cuando desarmes el árbol 📌
+        #decoracionnavideña #impresion3d #tips #impronta3d
+      slides:
+        - {tipo: "info", titulo: "Cuidá tu deco", items: ["Lejos del sol y del calor", "Siempre vela LED", "Paño seco para limpiar"]}
+        - {tipo: "info", titulo: "Al guardarla", items: ["Envolvé cada pieza en papel", "En una caja, sin peso encima", "En un lugar fresco"]}
+        - {tipo: "cta", nombre_corto: "algo para tu casa"}
+    historias:
+      - {tipo: "texto", etiqueta: "Detrás de escena", titulo: "Capa por capa", texto: "Cada figura tejida lleva entre 4 y 6 horas de impresión. Por eso cada una es única."}
+      - {tipo: "texto", etiqueta: "Reyes", titulo: "Todavía llegás", texto: "Si encargás esta semana, lo tenés antes del 6/1. Escribinos por DM."}
+      - {tipo: "texto", etiqueta: "Tienda online", titulo: "Mirá todo", texto: "Todos los productos con fotos en nuestra tienda online (link en la bio)."}
+
+  - fecha: 2026-12-22
+    post:
+      caption: |
+        La deco no se guarda el 25: ideas para seguir hasta Año Nuevo 🥂
+
+        ✨ Dejá la corona en la puerta hasta Reyes.
+        ✨ Sumá dorado a la mesa del 31: estrellas, velas y servilleteros.
+        ✨ Las figuras tejidas quedan lindas todo el invierno… ¡y todo el año en la repisa!
+
+        #añonuevo #decoracion #deco #impronta3d
+      slides:
+        - {tipo: "info", titulo: "Hasta Año Nuevo", items: ["La corona, hasta Reyes", "Dorado para el 31", "Figuras tejidas todo el año"]}
+        - {tipo: "info", titulo: "Mesa del 31", items: ["Estrellas y velas LED", "Servilleteros en dorado o crema", "Un farol como centro"]}
+        - {tipo: "cta", nombre_corto: "tu deco de fin de año"}
+    historias:
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Toque dorado", texto: "Para el 31, cambiá el rojo por dorado y crema: la misma deco se ve nueva."}
+      - {tipo: "texto", etiqueta: "Reyes", titulo: "Últimos días", texto: "Encargá antes del 30/12 y lo tenés antes del 6/1."}
+      - {tipo: "texto", etiqueta: "Pedidos", titulo: "Seguimos atendiendo", texto: "Durante las fiestas seguimos tomando pedidos por DM."}
+
+  - fecha: 2026-12-23
+    post:
+      caption: |
+        ¡Feliz Navidad de parte de Impronta 3D! 🎄✨
+
+        Gracias por llenar sus casas con nuestras piezas este año. Que estas fiestas vengan con mesas llenas, luz cálida y mucho abrazo.
+
+        Seguimos tomando pedidos durante las fiestas: escribinos por DM.
+        #felizNavidad #navidad2026 #felicesfiestas #impronta3d
+      slides:
+        - {tipo: "info", titulo: "¡Feliz Navidad!", items: ["Gracias por este año", "Mesas llenas y luz cálida", "Seguimos tomando pedidos"]}
+        - {tipo: "cta", nombre_corto: "algo para tu casa"}
+    historias:
+      - {tipo: "texto", etiqueta: "Navidad", titulo: "¡Feliz Navidad!", texto: "Gracias por acompañarnos este año. ¡Felices fiestas!"}
+      - {tipo: "texto", etiqueta: "Pedidos", titulo: "Seguimos atendiendo", texto: "Durante las fiestas seguimos tomando pedidos por DM."}
+      - {tipo: "texto", etiqueta: "Reyes", titulo: "Regalá para Reyes", texto: "Encargá antes del 30/12 y lo tenés antes del 6/1."}

@@ -1742,5 +1742,363 @@
       "contenido/media/2026-12-16/historia-3.jpg"
     ],
     "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-17-historia-1",
+    "fecha": "2026-12-17",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": "pinguino-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-17/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-17-post",
+    "fecha": "2026-12-17",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": "pinguino-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-17/post-1.jpg",
+      "contenido/media/2026-12-17/post-2.jpg",
+      "contenido/media/2026-12-17/post-3.jpg",
+      "contenido/media/2026-12-17/post-4.jpg",
+      "contenido/media/2026-12-17/post-5.jpg"
+    ],
+    "caption": "Llegó el invitado más tierno de la Navidad 🐧\n\nPingüino de 12 cm con textura de punto, panza y carita blancas, gorrito y bufanda rojos y pico dorado. Queda precioso en la repisa, en la mesa navideña o al lado del arbolito, y es un regalo que encanta a grandes y chicos.\n\nDiseño exclusivo Impronta 3D, en 4 colores ✨\n#pinguino #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-17-historia-2",
+    "fecha": "2026-12-17",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-17/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-17-reel",
+    "fecha": "2026-12-17",
+    "hora": "19:00",
+    "tipo": "REEL",
+    "producto": "pinguino-tejido",
+    "imagenes": [
+      "contenido/media/2026-12-17/reel.mp4"
+    ],
+    "caption": "Llegó el invitado más tierno de la Navidad 🐧\n\nPingüino de 12 cm con textura de punto, panza y carita blancas, gorrito y bufanda rojos y pico dorado. Queda precioso en la repisa, en la mesa navideña o al lado del arbolito, y es un regalo que encanta a grandes y chicos.\n\nDiseño exclusivo Impronta 3D, en 4 colores ✨\n#pinguino #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-17-historia-3",
+    "fecha": "2026-12-17",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-17/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-18-historia-1",
+    "fecha": "2026-12-18",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": "corona-navidena-tejida",
+    "imagenes": [
+      "contenido/media/2026-12-18/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-18-post",
+    "fecha": "2026-12-18",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": "corona-navidena-tejida",
+    "imagenes": [
+      "contenido/media/2026-12-18/post-1.jpg",
+      "contenido/media/2026-12-18/post-2.jpg",
+      "contenido/media/2026-12-18/post-3.jpg",
+      "contenido/media/2026-12-18/post-4.jpg",
+      "contenido/media/2026-12-18/post-5.jpg"
+    ],
+    "caption": "La bienvenida más cálida empieza en la puerta 🎄\n\nCorona de 16 cm con textura de punto, como tejida a mano, con moño y bayas rojas. Colgala en la puerta o la pared, o apoyala en la mesa con una vela en el medio.\n\nDiseño exclusivo Impronta 3D, en verde, crema o blanco ✨\n#coronanavideña #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-18-historia-2",
+    "fecha": "2026-12-18",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-18/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-18-reel",
+    "fecha": "2026-12-18",
+    "hora": "19:00",
+    "tipo": "REEL",
+    "producto": "corona-navidena-tejida",
+    "imagenes": [
+      "contenido/media/2026-12-18/reel.mp4"
+    ],
+    "caption": "La bienvenida más cálida empieza en la puerta 🎄\n\nCorona de 16 cm con textura de punto, como tejida a mano, con moño y bayas rojas. Colgala en la puerta o la pared, o apoyala en la mesa con una vela en el medio.\n\nDiseño exclusivo Impronta 3D, en verde, crema o blanco ✨\n#coronanavideña #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-18-historia-3",
+    "fecha": "2026-12-18",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-18/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-19-historia-1",
+    "fecha": "2026-12-19",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-19/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-19-post",
+    "fecha": "2026-12-19",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-19/post-1.jpg",
+      "contenido/media/2026-12-19/post-2.jpg",
+      "contenido/media/2026-12-19/post-3.jpg"
+    ],
+    "caption": "¿No llegaste con los regalos? Regalá deco para Reyes 👑✨\n\nImprimimos todo a pedido. Si lo encargás esta semana, lo tenés antes del 6 de enero.\n\nFiguras tejidas, faroles con vela LED y adornos para el árbol: escribinos por DM y te ayudamos a elegir.\n#reyes #regalos #decoracion #impronta3d\n#navidad #impresion3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-19-historia-2",
+    "fecha": "2026-12-19",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-19/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-19-historia-3",
+    "fecha": "2026-12-19",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-19/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-20-historia-1",
+    "fecha": "2026-12-20",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-20/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-20-post",
+    "fecha": "2026-12-20",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-20/post-1.jpg",
+      "contenido/media/2026-12-20/post-2.jpg",
+      "contenido/media/2026-12-20/post-3.jpg",
+      "contenido/media/2026-12-20/post-4.jpg",
+      "contenido/media/2026-12-20/post-5.jpg"
+    ],
+    "caption": "Tu mesa de Nochebuena en 3 pasos 🕯️🎄\n\n1️⃣ Un centro: una corona con una vela LED en el medio, o un farol.\n2️⃣ Detalles en cada lugar: servilleteros o un adornito con el nombre de cada invitado.\n3️⃣ Luz cálida: velas LED y guirnaldas, nada de luces frías.\n\nGuardalo para armar tu mesa 📌\n#mesanavideña #nochebuena #decoracionnavideña #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-20-historia-2",
+    "fecha": "2026-12-20",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-20/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-20-historia-3",
+    "fecha": "2026-12-20",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-20/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-21-historia-1",
+    "fecha": "2026-12-21",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-21/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-21-post",
+    "fecha": "2026-12-21",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-21/post-1.jpg",
+      "contenido/media/2026-12-21/post-2.jpg",
+      "contenido/media/2026-12-21/post-3.jpg"
+    ],
+    "caption": "Tu deco impresa en 3D te acompaña muchas Navidades si la cuidás así ✨\n\n🌞 Lejos del sol directo y de fuentes de calor.\n🕯️ En faroles y portavelas, siempre vela LED.\n🧽 Limpiala con un paño seco o apenas húmedo.\n📦 Al guardarla, envolvela en papel y en una caja.\n\nGuardalo para cuando desarmes el árbol 📌\n#decoracionnavideña #impresion3d #tips #impronta3d\n#navidad #decoracion",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-21-historia-2",
+    "fecha": "2026-12-21",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-21/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-21-historia-3",
+    "fecha": "2026-12-21",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-21/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-22-historia-1",
+    "fecha": "2026-12-22",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-22/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-22-post",
+    "fecha": "2026-12-22",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-22/post-1.jpg",
+      "contenido/media/2026-12-22/post-2.jpg",
+      "contenido/media/2026-12-22/post-3.jpg"
+    ],
+    "caption": "La deco no se guarda el 25: ideas para seguir hasta Año Nuevo 🥂\n\n✨ Dejá la corona en la puerta hasta Reyes.\n✨ Sumá dorado a la mesa del 31: estrellas, velas y servilleteros.\n✨ Las figuras tejidas quedan lindas todo el invierno… ¡y todo el año en la repisa!\n\n#añonuevo #decoracion #deco #impronta3d\n#navidad #impresion3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-22-historia-2",
+    "fecha": "2026-12-22",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-22/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-22-historia-3",
+    "fecha": "2026-12-22",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-22/historia-3.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-23-historia-1",
+    "fecha": "2026-12-23",
+    "hora": "10:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-23/historia-1.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-23-post",
+    "fecha": "2026-12-23",
+    "hora": "12:30",
+    "tipo": "CAROUSEL",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-23/post-1.jpg",
+      "contenido/media/2026-12-23/post-2.jpg"
+    ],
+    "caption": "¡Feliz Navidad de parte de Impronta 3D! 🎄✨\n\nGracias por llenar sus casas con nuestras piezas este año. Que estas fiestas vengan con mesas llenas, luz cálida y mucho abrazo.\n\nSeguimos tomando pedidos durante las fiestas: escribinos por DM.\n#felizNavidad #navidad2026 #felicesfiestas #impronta3d\n#navidad #decoracion #impresion3d",
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-23-historia-2",
+    "fecha": "2026-12-23",
+    "hora": "16:00",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-23/historia-2.jpg"
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "2026-12-23-historia-3",
+    "fecha": "2026-12-23",
+    "hora": "20:30",
+    "tipo": "STORY",
+    "producto": null,
+    "imagenes": [
+      "contenido/media/2026-12-23/historia-3.jpg"
+    ],
+    "estado": "pendiente"
   }
 ]
