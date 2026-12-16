@@ -42,3 +42,16 @@ colores_png:
 - negro
 - rojo
 - azul
+en_uso:
+  foto:
+    id: o3iZvGZtDng
+    nombre: madera-guirnalda
+  escena: apoyado
+  margen: 1.1
+  color: verde
+  angulo: 45
+  giro: 0
+  punto:
+  - 900
+  - 900
+  escala: 1.7
