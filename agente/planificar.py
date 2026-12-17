@@ -4,6 +4,12 @@ Uso:
     python -m agente.planificar planes/2026-10-20.yaml
 
 Formato del plan: ver planes/EJEMPLO.yaml
+
+Diseño (desde 17/12/2026): cada día lleva un tema visual distinto (`disenio.elegir_tema`), con la paleta de la
+temporada de su fecha. El tema elegido se guarda en el calendario (`estilo` de cada entrada) para que el día
+siguiente no repita. Un día puede fijar partes del tema con `estilo: {portada: collage, titulo: serif}`.
+Reglas que se validan: un producto por post, la portada abre con la foto del producto en uso (nada de placas
+de solo texto) y dos posts seguidos nunca tienen la misma portada ni los mismos colores.
 """
 import argparse
 import re
@@ -69,15 +75,49 @@ def armar_caption(texto):
     return texto
 
 
-def render_slide(s, slug_default):
+def png_opcional(slug, nombre):
+    ruta = PRODUCTOS / slug / "fotos" / "png" / nombre
+    return ruta if slug and ruta.exists() else None
+
+
+def extras_collage(slug, s):
+    """Renders sin fondo para las celdas chicas del collage: los del plan o hero + detalle (u otro color)."""
+    if s.get("extras"):
+        return [png(slug, n) for n in s["extras"]]
+    info = producto(slug)
+    otros = [f"{c}.png" for c in (info.get("colores_png") or [])[1:3]]
+    return [p for p in (png_opcional(slug, n) for n in ["hero.png", "detalle.png"] + otros) if p][:2]
+
+
+def foco(slug):
+    """Dónde está el producto en su foto en uso (0-1), según la receta: así los recortes no lo dejan afuera."""
+    r = (producto(slug).get("en_uso") or {}) if slug else {}
+    if r.get("foco"):              # la receta puede fijarlo (ej: vista de frente, el ancla no es la base)
+        return tuple(r["foco"])
+    if not r.get("punto"):
+        return (0.5, 0.5)
+    x0, y0, x1, y1 = r.get("recorte") or (0, 0, None, None)
+    if x1 is None:
+        from PIL import Image
+        with Image.open(RAIZ / "fondos" / f"{r['foto']['nombre']}.jpg") as im:
+            x1, y1 = im.size
+    fx = (r["punto"][0] - x0) / (x1 - x0)
+    fy = (r["punto"][1] - y0) / (y1 - y0) - 0.1   # el punto es la base: el producto está un poco más arriba
+    return (min(0.9, max(0.1, fx)), min(0.9, max(0.1, fy)))
+
+
+def render_slide(s, slug_default, dia=None):
     slug = s.get("producto", slug_default)
     tipo = s["tipo"]
+    disenio.FOCO["valor"] = foco(slug)
     if tipo == "portada":
-        return disenio.slide_portada(foto(slug, s["foto"]), s["titulo"], s.get("subtitulo"), s.get("etiqueta"))
+        return disenio.slide_portada(foto(slug, s["foto"]), s["titulo"], s.get("subtitulo"), s.get("etiqueta"),
+                                     extras_collage(slug, s) if slug else [], s.get("estilo"))
     if tipo == "foto":
         return disenio.slide_foto(foto(slug, s["foto"]))
     if tipo == "info":
-        return disenio.slide_info(s["titulo"], s["items"])
+        return disenio.slide_info(s["titulo"], s["items"], png_opcional(slug, s.get("png", "detalle.png"))
+                                  or png_opcional(slug, "hero.png"))
     if tipo == "cta":
         return disenio.slide_cta(s.get("nombre_corto"))
     # estilo catálogo (renders sin fondo de fotos/png/)
@@ -99,16 +139,19 @@ def render_slide(s, slug_default):
         return disenio.slide_pasos(s["titulo"], s["pasos"], png(slug, s.get("png", "hero.png")),
                                    s.get("tono", "verde"))
     if tipo == "cta_producto":
-        return disenio.slide_cta_producto(png(slug, s.get("png", "hero.png")), s.get("nombre_corto"), en_ml(slug))
+        en_uso = PRODUCTOS / slug / "fotos" / "en-uso.jpg"
+        return disenio.slide_cta_producto(png(slug, s.get("png", "hero.png")), s.get("nombre_corto"), en_ml(slug),
+                                          disenio.cargar_foto(en_uso) if en_uso.exists() else None, s.get("estilo"))
     sys.exit(f"Tipo de slide desconocido: {tipo}")
 
 
 def render_historia(h):
     tipo = h["tipo"]
+    disenio.FOCO["valor"] = foco(h.get("producto"))
     if tipo == "foto":
         return disenio.historia_foto(foto(h["producto"], h["foto"]), h["titulo"], h.get("subtitulo"), h.get("etiqueta"))
     if tipo == "texto":
-        return disenio.historia_texto(h["titulo"], h["texto"], h.get("etiqueta"))
+        return disenio.historia_texto(h["titulo"], h["texto"], h.get("etiqueta"), h.get("mascota"))
     if tipo == "hero":
         tono = h.get("tono") or disenio.tono_para(color_principal(h["producto"]))
         return disenio.historia_hero(png(h["producto"], h.get("png", "hero.png")), h["titulo"], h.get("subtitulo"),
@@ -116,19 +159,58 @@ def render_historia(h):
     sys.exit(f"Tipo de historia desconocido: {tipo}")
 
 
-def procesar(plan, reemplazar=False):
+PORTADAS_FOTO = {"portada"}
+
+
+def validar_post(fecha, p, items):
+    """Regla de oro (17/12/2026): un producto nuevo por día y la portada es el producto en uso."""
+    if not p.get("producto"):
+        sys.exit(f"{fecha}: el post no tiene producto. Cada día va un producto nuevo (si faltan, diseñá más: "
+                 "AGENTE.md > Regla de oro); los tips y saludos van en historias.")
+    primero = p["slides"][0]
+    if primero["tipo"] not in PORTADAS_FOTO or not primero.get("foto"):
+        sys.exit(f"{fecha}: la portada del post tiene que ser la foto del producto en uso "
+                 f"({{tipo: portada, foto: en-uso.jpg, ...}}), no '{primero['tipo']}'. Las placas de solo texto "
+                 "están prohibidas como portada del feed.")
+    antes = sorted({i["fecha"] for i in items if i.get("producto") == p["producto"] and i["tipo"] != "STORY"
+                    and i["fecha"] != fecha and i["estado"] == "publicado"})
+    if antes:
+        print(f"Aviso {fecha}: {p['producto']} ya salió en el feed el {', '.join(antes)} (los productos no se repiten)",
+              file=sys.stderr)
+
+
+def temas_previos(items, fecha):
+    """Temas de los posts anteriores a `fecha` (del calendario), del más viejo al más nuevo."""
+    previos = sorted((i for i in items if i["id"].endswith("-post") and i["fecha"] < fecha and i.get("estilo")),
+                     key=lambda i: i["fecha"])
+    return [i["estilo"] for i in previos[-6:]]
+
+
+def procesar(plan, reemplazar=False, desde=None):
     items = calendario.cargar()
+    if desde:  # rehacer solo desde una fecha (los días anteriores del plan quedan como están)
+        plan = dict(plan, dias=[d for d in plan["dias"] if str(d["fecha"]) >= desde])
     horarios = CONFIG["horarios"]
     nuevos = []
+    anteriores = None
     for dia in plan["dias"]:
         fecha = str(dia["fecha"])
         carpeta = RAIZ / "contenido" / "media" / fecha
         rel = lambda p: p.relative_to(RAIZ).as_posix()
+        if anteriores is None:
+            anteriores = temas_previos(items, fecha)
+        tema = disenio.elegir_tema(fecha, anteriores)
+        tema.update(dia.get("estilo") or {})
+        if anteriores and all(tema.get(k) == anteriores[-1].get(k) for k in ("portada", "combo")):
+            sys.exit(f"{fecha}: el estilo fijado repite la portada y los colores del día anterior")
+        disenio.aplicar(tema, fecha)
+        anteriores.append(tema)
+        estilo = {k: tema[k] for k in ("nombre", "temporada", "portada", "fondo", "titulo", "cierre", "combo", "claro")}
 
         if "post" in dia:
             p = dia["post"]
-            if p.get("producto"):  # sin producto: post general (tips, personalizados, cómo comprar)
-                producto(p["producto"])
+            validar_post(fecha, p, items)
+            producto(p["producto"])
             rutas = []
             for n, s in enumerate(p["slides"], 1):
                 rutas.append(rel(disenio.guardar(render_slide(s, p.get("producto")), carpeta / f"post-{n}.jpg")))
@@ -136,7 +218,7 @@ def procesar(plan, reemplazar=False):
                 "id": f"{fecha}-post", "fecha": fecha, "hora": horarios["post"],
                 "tipo": "CAROUSEL" if len(rutas) > 1 else "IMAGE",
                 "producto": p.get("producto"), "imagenes": rutas,
-                "caption": armar_caption(p["caption"]), "estado": "pendiente",
+                "caption": armar_caption(p["caption"]), "estado": "pendiente", "estilo": estilo,
             })
 
         if "reel" in dia:
@@ -156,7 +238,7 @@ def procesar(plan, reemplazar=False):
             nuevos.append({
                 "id": f"{fecha}-historia-{n}", "fecha": fecha, "hora": horarios[f"historia-{n}"],
                 "tipo": "STORY", "producto": h.get("producto"), "imagenes": [ruta],
-                "estado": "pendiente",
+                "estado": "pendiente", "estilo": estilo,
             })
 
     ids_nuevos = {n["id"] for n in nuevos}
@@ -175,11 +257,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("plan")
     ap.add_argument("--reemplazar", action="store_true", help="pisa entradas pendientes con el mismo id")
+    ap.add_argument("--desde", help="AAAA-MM-DD: procesa solo los días desde esa fecha")
     args = ap.parse_args()
     plan = yaml.safe_load(Path(args.plan).read_text(encoding="utf-8"))
-    nuevos = procesar(plan, args.reemplazar)
+    nuevos = procesar(plan, args.reemplazar, args.desde)
     for n in nuevos:
-        print(f"{n['id']:<24} {n['hora']}  {n['tipo']:<8} {len(n['imagenes'])} img")
+        print(f"{n['id']:<24} {n['hora']}  {n['tipo']:<8} {len(n['imagenes'])} img  {n.get('estilo', {}).get('nombre', '')}")
 
 
 if __name__ == "__main__":
