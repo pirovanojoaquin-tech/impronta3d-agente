@@ -226,5 +226,45 @@
     "propuesto": "2026-12-14",
     "estado": "aprobado",
     "respondido": "2026-12-14"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Búho tejido con moñito",
+    "slug": "buho-tejido-con-monito",
+    "propuesto": "2026-12-17",
+    "estado": "aprobado",
+    "respondido": "2026-12-17"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Golosinero tejido con tapa de gorro de Papá Noel",
+    "slug": "golosinero-tejido-con-tapa-de-gorro-de-papa-noel",
+    "propuesto": "2026-12-17",
+    "estado": "aprobado",
+    "respondido": "2026-12-17"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Maceta tejida navideña",
+    "slug": "maceta-tejida-navidena",
+    "propuesto": "2026-12-17",
+    "estado": "aprobado",
+    "respondido": "2026-12-17"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Papá Noel tejido",
+    "slug": "papa-noel-tejido",
+    "propuesto": "2026-12-17",
+    "estado": "aprobado",
+    "respondido": "2026-12-17"
+  },
+  {
+    "printables_id": null,
+    "nombre": "Portacubiertos tejido navideño",
+    "slug": "portacubiertos-tejido-navideno",
+    "propuesto": "2026-12-17",
+    "estado": "aprobado",
+    "respondido": "2026-12-17"
   }
 ]

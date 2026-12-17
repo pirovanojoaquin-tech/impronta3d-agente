@@ -1,0 +1,40 @@
+nombre: Búho tejido con moñito
+descripcion: Búho de 13 cm con textura de punto, panza y ojos grandes color crema,
+  piquito y patitas dorados y moñito rojo. Para la repisa, la mesa de Navidad o el
+  cuarto de los chicos.
+personalizable: Color del cuerpo a elección; panza crema, pico dorado y moño rojo
+precio: 10200
+gramos: 84.7
+tiempo: 4 h 38 min
+colores:
+- marroncito
+- gris
+- blanco
+destacado: false
+notas: null
+origen: propio
+diseno: buho-tejido
+inspiracion: Los búhos tejidos de la deco nórdica "cozy". Diseño propio en 4 colores
+  (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/buho-tejido/cuerpo.stl
+  gramos: 73.7
+- archivo: acento.stl
+  ruta: disenos/buho-tejido/acento.stl
+  gramos: 8.0
+  color: crema
+- archivo: acento2.stl
+  ruta: disenos/buho-tejido/acento2.stl
+  gramos: 1.1
+  color: dorado
+- archivo: acento3.stl
+  ruta: disenos/buho-tejido/acento3.stl
+  gramos: 1.8
+  color: rojo
+escala: null
+ml_titulo: Buho Tejido Decoracion Figura Navidad Adorno Repisa Regalo

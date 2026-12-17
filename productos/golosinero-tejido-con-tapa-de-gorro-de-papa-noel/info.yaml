@@ -1,0 +1,43 @@
+nombre: Golosinero tejido con tapa de gorro de Papá Noel
+descripcion: Frasco redondo de 10 cm con textura de punto y tapa con forma de gorro
+  de Papá Noel, con ribete y pompón blancos. Para tener caramelos, bombones o garrapiñadas
+  a mano en la mesa de Navidad.
+personalizable: Color del frasco a elección; tapa roja con ribete blanco
+precio: 17600
+gramos: 146.2
+tiempo: 5 h 56 min
+colores:
+- blanco
+- crema
+- verde
+destacado: false
+notas: null
+origen: propio
+diseno: golosinero-tejido-gorro-papa-noel
+inspiracion: Los frascos navideños con tapa de gorro de Papá Noel. Diseño propio en
+  3 colores (AMS), frasco y tapa por separado.
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/cuerpo.stl
+  gramos: 88.1
+- archivo: tapa.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/tapa.stl
+  gramos: 37.6
+  color: rojo
+- archivo: piel.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/piel.stl
+  gramos: 20.4
+  color: blanco
+- archivo: golosinas.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/golosinas.stl
+  gramos: 0.0
+  color: verde
+  foto: true
+escala: null
+problema: Los caramelos y bombones de la mesa navideña quedan en bolsas o platos sueltos;
+  el frasco con tapa los guarda y decora.
+ml_titulo: Golosinero Navideño Frasco Tapa Gorro Papa Noel Caramelos

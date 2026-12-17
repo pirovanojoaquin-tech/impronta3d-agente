@@ -1,0 +1,43 @@
+nombre: Portacubiertos tejido navideño
+descripcion: Vaso de 10 cm con textura de punto para tener los cubiertos a mano en
+  la mesa de Navidad, con cinta roja, moño y hojas de acebo. El resto del año, portalápices
+  o florero seco.
+personalizable: Color del vaso a elección; cinta roja y acebo verde
+precio: 10300
+gramos: 85.6
+tiempo: 3 h 34 min
+colores:
+- crema
+- blanco
+- verde
+destacado: false
+notas: null
+origen: propio
+diseno: portacubiertos-tejido
+inspiracion: Los portacubiertos de tela y crochet de las mesas navideñas nórdicas.
+  Diseño propio en 3 colores (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/portacubiertos-tejido/cuerpo.stl
+  gramos: 71.9
+- archivo: cinta.stl
+  ruta: disenos/portacubiertos-tejido/cinta.stl
+  gramos: 11.9
+  color: rojo
+- archivo: acebo.stl
+  ruta: disenos/portacubiertos-tejido/acebo.stl
+  gramos: 1.8
+  color: verde
+- archivo: cubiertos.stl
+  ruta: disenos/portacubiertos-tejido/cubiertos.stl
+  gramos: 0.0
+  color: gris
+  foto: true
+escala: null
+problema: En la mesa de Navidad los cubiertos quedan lejos o desparramados; así están
+  a mano y la mesa queda vestida.
+ml_titulo: Portacubiertos Navideño Tejido Mesa Navidad Decoracion Moño

@@ -1,0 +1,43 @@
+nombre: Maceta tejida navideña
+descripcion: Maceta de 11 cm con textura de punto, banda crema con copos rojos y agujero
+  de drenaje. Para el pinito, la flor de Navidad o una suculenta; queda como un adorno
+  más de la casa.
+personalizable: Color de la maceta a elección; banda crema con copos rojos
+precio: 14100
+gramos: 116.9
+tiempo: 4 h 16 min
+colores:
+- rojo
+- verde
+- blanco
+destacado: false
+notas: null
+origen: propio
+diseno: maceta-tejida-navidena
+inspiracion: Los cubremacetas tejidos de la deco nórdica de invierno. Diseño propio
+  en 3 colores (AMS).
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/maceta-tejida-navidena/cuerpo.stl
+  gramos: 90.3
+- archivo: banda.stl
+  ruta: disenos/maceta-tejida-navidena/banda.stl
+  gramos: 25.3
+  color: crema
+- archivo: copos.stl
+  ruta: disenos/maceta-tejida-navidena/copos.stl
+  gramos: 1.3
+  color: rojo
+- archivo: pino.stl
+  ruta: disenos/maceta-tejida-navidena/pino.stl
+  gramos: 0.0
+  color: verde
+  foto: true
+escala: null
+problema: El pinito o la flor de Navidad vienen en maceta de plástico fea; esta la
+  viste para la fiesta y tiene drenaje.
+ml_titulo: Maceta Navideña Tejida Decoracion Navidad Pino Flor Drenaje

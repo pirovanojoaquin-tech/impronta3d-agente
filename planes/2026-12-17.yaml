@@ -1,5 +1,7 @@
-# Semana del 17 al 23/12/2026 (modo automático): 2 productos nuevos con imagen en uso y reel
-# (pingüino tejido y corona navideña tejida) y 5 posts generales: Reyes, mesa de Navidad, Año Nuevo y saludo.
+# Semana del 17 al 23/12/2026 (modo automático). Rehecho el 17/12 (pedido del dueño: "siempre lo mismo, muy feo"):
+# un producto nuevo por día con imagen en uso, plantillas que cambian cada día con la paleta de fiestas.
+# 5 diseños propios nuevos (Papá Noel, portacubiertos, búho, golosinero y maceta, todos tejidos).
+# Procesado con: python -m agente.planificar planes/2026-12-17.yaml --reemplazar --desde 2026-12-18
 dias:
   - fecha: 2026-12-17
     reel: {gancho: "Un pingüino que parece tejido a mano", beneficios: ["Gorrito y bufanda rojos", "Textura de lana, impreso en 3D", "Diseño propio Impronta 3D"], color: "negro", angulo: 10}
@@ -47,97 +49,105 @@ dias:
 
   - fecha: 2026-12-19
     post:
+      producto: papa-noel-tejido
       caption: |
-        ¿No llegaste con los regalos? Regalá deco para Reyes 👑✨
+        Llegó el invitado que faltaba 🎅
 
-        Imprimimos todo a pedido. Si lo encargás esta semana, lo tenés antes del 6 de enero.
+        Papá Noel de 15 cm con textura de punto, como tejido a mano: abrigo y gorro rojos, barba y pompón blancos, cinturón con hebilla y carita con nariz. Queda precioso en la repisa, en la mesa navideña o al pie del árbol, y completa la familia de muñecos tejidos.
 
-        Figuras tejidas, faroles con vela LED y adornos para el árbol: escribinos por DM y te ayudamos a elegir.
-        #reyes #regalos #decoracion #impronta3d
+        Diseño exclusivo Impronta 3D ✨
+        #papanoel #decoracionnavideña #navidad2026 #deconavidad
       slides:
-        - {tipo: "info", titulo: "Regalá deco para Reyes", items: ["Imprimimos a pedido", "En el color que elijas", "Llega antes del 6/1"]}
-        - {tipo: "info", titulo: "Ideas", items: ["Figuras tejidas: reno, osito, pingüino", "Faroles con vela LED", "Adornos con nombre"]}
-        - {tipo: "cta", nombre_corto: "un regalo para Reyes"}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 15 cm", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Como tejido a mano", subtitulo: "Papá Noel tejido · 15 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
+        - {tipo: "info", titulo: "Detalles que enamoran", items: ["Barba y pompón blancos", "Cinturón con hebilla", "Carita con nariz"]}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "el Papá Noel tejido"}
     historias:
-      - {tipo: "texto", etiqueta: "Reyes", titulo: "Todavía estás a tiempo", texto: "Encargá esta semana y lo tenés antes del 6/1. Escribinos por DM."}
-      - {tipo: "texto", etiqueta: "Idea de regalo", titulo: "Con su nombre", texto: "Los adornos con nombre son el regalo más personal: uno por cada integrante de la familia."}
-      - {tipo: "texto", etiqueta: "Impresión 3D", titulo: "Hecho a pedido", texto: "Cada pieza se imprime cuando la pedís, en el color que elegís."}
+      - {tipo: "foto", producto: "papa-noel-tejido", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 15 cm"}
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "La familia completa", texto: "Papá Noel, pingüino, muñeco de nieve, reno y osito: armá tu escena navideña tejida en la repisa."}
+      - {tipo: "hero", producto: "papa-noel-tejido", etiqueta: "Ideal para regalar", titulo: "Papá Noel tejido", subtitulo: "Para la repisa o la mesa"}
 
   - fecha: 2026-12-20
     post:
+      producto: portacubiertos-tejido-navideno
       caption: |
-        Tu mesa de Nochebuena en 3 pasos 🕯️🎄
+        La mesa del 24 empieza por los detalles 🍽️🎄
 
-        1️⃣ Un centro: una corona con una vela LED en el medio, o un farol.
-        2️⃣ Detalles en cada lugar: servilleteros o un adornito con el nombre de cada invitado.
-        3️⃣ Luz cálida: velas LED y guirnaldas, nada de luces frías.
+        Portacubiertos de 10 cm con textura de punto, cinta roja con moño y hojas de acebo. Tenés los cubiertos a mano y la mesa queda vestida de fiesta. El resto del año, portalápices o florero seco.
 
-        Guardalo para armar tu mesa 📌
-        #mesanavideña #nochebuena #decoracionnavideña #deconavidad
+        Diseño exclusivo Impronta 3D, en el color que quieras ✨
+        #mesanavideña #decoracionnavideña #navidad2026 #deconavidad
       slides:
-        - {tipo: "info", titulo: "Tu mesa de Nochebuena", items: ["Un centro de mesa", "Detalles en cada lugar", "Luz cálida"]}
-        - {tipo: "info", titulo: "1. El centro", items: ["Corona con una vela LED", "O un farol con estrellas", "Bajo, para verse las caras"]}
-        - {tipo: "info", titulo: "2. Cada lugar", items: ["Servilleteros tejidos", "Un adorno con el nombre", "Que se lo lleven de recuerdo"]}
-        - {tipo: "info", titulo: "3. Luz cálida", items: ["Velas LED", "Guirnaldas de luz cálida", "Apagá la luz de techo"]}
-        - {tipo: "cta", nombre_corto: "tu mesa navideña"}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "La mesa del 24, lista", subtitulo: "Portacubiertos tejido", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Cubiertos a mano", subtitulo: "Con cinta, moño y acebo", etiqueta: "Mesa navideña", sellos: ["Textura tejida", "3 colores", "A pedido"]}
+        - {tipo: "info", titulo: "Sirve todo el año", items: ["En Navidad, cubiertos a mano", "Después, portalápices", "O florero de ramas secas"]}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "el portacubiertos"}
     historias:
-      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Nombres en la mesa", texto: "Un adorno con el nombre de cada invitado sirve de tarjeta y de recuerdo."}
-      - {tipo: "texto", etiqueta: "Seguridad", titulo: "Siempre vela LED", texto: "En nuestros faroles y portavelas usá velas LED: dan la misma luz cálida y son seguras."}
-      - {tipo: "texto", etiqueta: "Pregunta", titulo: "¿Cómo es tu mesa?", texto: "¿Clásica en rojo y verde o nórdica en blanco? Contanos por DM."}
+      - {tipo: "foto", producto: "portacubiertos-tejido-navideno", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "La mesa del 24", subtitulo: "Portacubiertos tejido"}
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Uno por cabecera", texto: "Poné un portacubiertos en cada punta de la mesa: nadie se estira y la mesa se ve armada."}
+      - {tipo: "hero", producto: "portacubiertos-tejido-navideno", etiqueta: "Mesa navideña", titulo: "Portacubiertos", subtitulo: "Con moño y acebo"}
 
   - fecha: 2026-12-21
     post:
+      producto: buho-tejido-con-monito
       caption: |
-        Tu deco impresa en 3D te acompaña muchas Navidades si la cuidás así ✨
+        Un búho con moñito para cuidar la casa estas fiestas 🦉✨
 
-        🌞 Lejos del sol directo y de fuentes de calor.
-        🕯️ En faroles y portavelas, siempre vela LED.
-        🧽 Limpiala con un paño seco o apenas húmedo.
-        📦 Al guardarla, envolvela en papel y en una caja.
+        13 cm con textura de punto, panza y ojos grandes color crema, piquito dorado y moñito rojo. Tierno, cálido y distinto: en la repisa, la biblioteca o el cuarto de los chicos.
 
-        Guardalo para cuando desarmes el árbol 📌
-        #decoracionnavideña #impresion3d #tips #impronta3d
+        Diseño exclusivo Impronta 3D.
+        #buho #decoracion #navidad2026 #deconavidad
       slides:
-        - {tipo: "info", titulo: "Cuidá tu deco", items: ["Lejos del sol y del calor", "Siempre vela LED", "Paño seco para limpiar"]}
-        - {tipo: "info", titulo: "Al guardarla", items: ["Envolvé cada pieza en papel", "En una caja, sin peso encima", "En un lugar fresco"]}
-        - {tipo: "cta", nombre_corto: "algo para tu casa"}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Un búho muy elegante", subtitulo: "Tejido, con moñito rojo", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Ojos grandes, moño rojo", subtitulo: "Búho tejido · 13 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
+        - {tipo: "info", titulo: "Por qué gusta tanto", items: ["Tierno sin ser infantil", "Va en cualquier repisa", "Queda todo el año"]}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "el búho tejido"}
     historias:
-      - {tipo: "texto", etiqueta: "Detrás de escena", titulo: "Capa por capa", texto: "Cada figura tejida lleva entre 4 y 6 horas de impresión. Por eso cada una es única."}
-      - {tipo: "texto", etiqueta: "Reyes", titulo: "Todavía llegás", texto: "Si encargás esta semana, lo tenés antes del 6/1. Escribinos por DM."}
-      - {tipo: "texto", etiqueta: "Tienda online", titulo: "Mirá todo", texto: "Todos los productos con fotos en nuestra tienda online (link en la bio)."}
+      - {tipo: "foto", producto: "buho-tejido-con-monito", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Búho tejido", subtitulo: "Con moñito rojo"}
+      - {tipo: "texto", etiqueta: "Regalos", titulo: "Todavía llegás", texto: "Imprimimos a pedido y en tu color. Escribinos por DM y te ayudamos a elegir el regalo."}
+      - {tipo: "hero", producto: "buho-tejido-con-monito", etiqueta: "Ideal para regalar", titulo: "Búho tejido", subtitulo: "13 cm de ternura"}
 
   - fecha: 2026-12-22
     post:
+      producto: golosinero-tejido-con-tapa-de-gorro-de-papa-noel
       caption: |
-        La deco no se guarda el 25: ideas para seguir hasta Año Nuevo 🥂
+        ¿Dónde van los caramelos de la mesa de Navidad? Acá 🍬🎅
 
-        ✨ Dejá la corona en la puerta hasta Reyes.
-        ✨ Sumá dorado a la mesa del 31: estrellas, velas y servilleteros.
-        ✨ Las figuras tejidas quedan lindas todo el invierno… ¡y todo el año en la repisa!
+        Frasco de 10 cm con textura de punto y tapa con forma de gorro de Papá Noel, con ribete y pompón blancos. Para caramelos, bombones o garrapiñadas, y para que los chicos los encuentren solos.
 
-        #añonuevo #decoracion #deco #impronta3d
+        Diseño exclusivo Impronta 3D ✨
+        #mesanavideña #golosinas #navidad2026 #deconavidad
       slides:
-        - {tipo: "info", titulo: "Hasta Año Nuevo", items: ["La corona, hasta Reyes", "Dorado para el 31", "Figuras tejidas todo el año"]}
-        - {tipo: "info", titulo: "Mesa del 31", items: ["Estrellas y velas LED", "Servilleteros en dorado o crema", "Un farol como centro"]}
-        - {tipo: "cta", nombre_corto: "tu deco de fin de año"}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Los caramelos, con gorro", subtitulo: "Golosinero tejido navideño", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Un frasco con gorrito", subtitulo: "Golosinero tejido · 10 cm", etiqueta: "Mesa navideña", sellos: ["Tapa gorro", "3 colores", "A pedido"]}
+        - {tipo: "pasos", titulo: "Cómo se usa", pasos: ["Llenalo de caramelos o bombones", "Tapalo con el gorro", "Ponelo en el centro de la mesa"]}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "el golosinero"}
     historias:
-      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Toque dorado", texto: "Para el 31, cambiá el rojo por dorado y crema: la misma deco se ve nueva."}
-      - {tipo: "texto", etiqueta: "Reyes", titulo: "Últimos días", texto: "Encargá antes del 30/12 y lo tenés antes del 6/1."}
-      - {tipo: "texto", etiqueta: "Pedidos", titulo: "Seguimos atendiendo", texto: "Durante las fiestas seguimos tomando pedidos por DM."}
+      - {tipo: "foto", producto: "golosinero-tejido-con-tapa-de-gorro-de-papa-noel", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Golosinero tejido", subtitulo: "Con tapa de gorro"}
+      - {tipo: "texto", etiqueta: "Idea deco", titulo: "Mesa dulce", texto: "Golosinero en el centro, portacubiertos en las puntas y velas: la mesa del 24 armada en 5 minutos."}
+      - {tipo: "hero", producto: "golosinero-tejido-con-tapa-de-gorro-de-papa-noel", etiqueta: "Ideal para regalar", titulo: "Golosinero", subtitulo: "Con tapa de gorro de Papá Noel"}
 
   - fecha: 2026-12-23
     post:
+      producto: maceta-tejida-navidena
       caption: |
-        ¡Feliz Navidad de parte de Impronta 3D! 🎄✨
+        El pinito de la mesa también se viste para la fiesta 🌲❄️
 
-        Gracias por llenar sus casas con nuestras piezas este año. Que estas fiestas vengan con mesas llenas, luz cálida y mucho abrazo.
+        Maceta de 11 cm con textura de punto, banda crema con copos rojos y agujero de drenaje. Para el pinito, la flor de Navidad o una suculenta: queda como un adorno más de la casa.
 
-        Seguimos tomando pedidos durante las fiestas: escribinos por DM.
-        #felizNavidad #navidad2026 #felicesfiestas #impronta3d
+        ¡Felices fiestas de parte de Impronta 3D! 🎄
+        #maceta #decoracionnavideña #navidad2026 #deconavidad
       slides:
-        - {tipo: "info", titulo: "¡Feliz Navidad!", items: ["Gracias por este año", "Mesas llenas y luz cálida", "Seguimos tomando pedidos"]}
-        - {tipo: "cta", nombre_corto: "algo para tu casa"}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "El pinito, abrigado", subtitulo: "Maceta tejida navideña", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Con copos de nieve", subtitulo: "Maceta tejida · 11 cm", etiqueta: "Diseño propio", sellos: ["Con drenaje", "3 colores", "A pedido"]}
+        - {tipo: "info", titulo: "Para qué sirve", items: ["Pinito o flor de Navidad", "Suculentas el resto del año", "Tiene agujero de drenaje"]}
+        - {tipo: "colores"}
+        - {tipo: "cta_producto", nombre_corto: "la maceta tejida"}
     historias:
-      - {tipo: "texto", etiqueta: "Navidad", titulo: "¡Feliz Navidad!", texto: "Gracias por acompañarnos este año. ¡Felices fiestas!"}
-      - {tipo: "texto", etiqueta: "Pedidos", titulo: "Seguimos atendiendo", texto: "Durante las fiestas seguimos tomando pedidos por DM."}
-      - {tipo: "texto", etiqueta: "Reyes", titulo: "Regalá para Reyes", texto: "Encargá antes del 30/12 y lo tenés antes del 6/1."}
+      - {tipo: "foto", producto: "maceta-tejida-navidena", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Maceta tejida", subtitulo: "Con copos de nieve"}
+      - {tipo: "texto", etiqueta: "Felices fiestas", titulo: "¡Felices fiestas!", texto: "Gracias por acompañarnos este año. Seguimos tomando pedidos por DM durante las fiestas."}
+      - {tipo: "hero", producto: "maceta-tejida-navidena", etiqueta: "Ideal para regalar", titulo: "Maceta tejida", subtitulo: "Para el pinito o la flor de Navidad"}
