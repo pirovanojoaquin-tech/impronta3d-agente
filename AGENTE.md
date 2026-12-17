@@ -113,6 +113,24 @@ El dueño ya no quiere propuestas: **los agentes eligen, aprueban y publican sol
    y hay productos en `productos/`, planificá **7 días más** a partir del último día programado
    (ver abajo). Revisá las imágenes con una hoja de contacto por día. Commit + push.
 
+## Regla de oro (17/12/2026, pedido del dueño): productos lindos, coloridos y útiles
+
+El dueño ve los productos y las publicaciones "realmente muy feos". Desde ahora, antes que cualquier otra regla:
+
+1. **Si el producto es útil** (portavelas, servilleteros, porta pan dulce, organizadores), tiene que resolver
+   un problema concreto: escribilo en una frase en `info.yaml > problema`. Si no, no va.
+2. **Si es decoración, tiene que ser atractivo y colorido**: 3-4 colores con AMS (rojo, verde, blanco, dorado,
+   crema), personajes con carita y detalles (gorrito, bufanda, moño), nunca una pieza de un solo color liso.
+   Apuntá al nivel de los más impresos de MakerWorld (renos, Papá Noel y muñecos tejidos con miles de
+   impresiones): tierno, cálido y que den ganas de tenerlo.
+3. **Marketing en situación de uso, siempre.** La primera foto de IG, ML y la web es el producto **puesto en una
+   casa real**: en la mesa navideña, colgado del árbol, en la repisa con luces cálidas, nunca el render solo
+   sobre fondo liso. Revisá la imagen como un cliente: si no da ganas de comprarlo en 2 segundos, rehacela
+   (escala, ángulo, fondo, colores) antes de publicar.
+4. **Fotos reales primero.** Las fotos reales del dueño (reno, arbolitos, adornos) se ven mucho mejor que los
+   renders: si un producto se vende o tiene preguntas, pedile por Telegram (una vez) que lo imprima y le saque
+   3 fotos en su casa.
+
 ## Qué productos buscar
 
 - **Noviembre y diciembre: casi todo Navidad** (al menos 3 de cada 4): adornos para el árbol, estrellas y
