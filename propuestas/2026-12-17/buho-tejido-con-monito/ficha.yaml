@@ -1,0 +1,48 @@
+nombre: Búho tejido con moñito
+descripcion: Búho de 13 cm con textura de punto, panza y ojos grandes color crema,
+  piquito y patitas dorados y moñito rojo. Para la repisa, la mesa de Navidad o el
+  cuarto de los chicos.
+inspiracion: Los búhos tejidos de la deco nórdica "cozy". Diseño propio en 4 colores
+  (AMS).
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: buho-tejido
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/buho-tejido/cuerpo.stl
+  gramos: 73.7
+- archivo: acento.stl
+  ruta: disenos/buho-tejido/acento.stl
+  gramos: 8.0
+  color: crema
+- archivo: acento2.stl
+  ruta: disenos/buho-tejido/acento2.stl
+  gramos: 1.1
+  color: dorado
+- archivo: acento3.stl
+  ruta: disenos/buho-tejido/acento3.stl
+  gramos: 1.8
+  color: rojo
+gramos: 84.7
+tiempo_min: 278
+tiempo: 4 h 38 min
+costo_filamento: 3388
+precio: 10200
+material: PLA
+colores_render:
+- marroncito
+- gris
+- blanco
+fotos:
+- archivo: 1.jpg
+  color: marroncito
+- archivo: 2.jpg
+  color: gris
+- archivo: 3.jpg
+  color: blanco
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.

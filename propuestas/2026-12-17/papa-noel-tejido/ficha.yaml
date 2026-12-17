@@ -1,0 +1,48 @@
+nombre: Papá Noel tejido
+descripcion: Papá Noel de 15 cm con textura de punto, abrigo y gorro rojos, barba
+  y pompón blancos, cinturón negro con hebilla y carita con nariz. Para la repisa,
+  la mesa navideña o al pie del árbol.
+inspiracion: Los Papá Noel tejidos de la deco navideña nórdica "cozy". Diseño propio
+  en 4 colores (AMS).
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: papa-noel-tejido
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/papa-noel-tejido/cuerpo.stl
+  gramos: 74.0
+- archivo: acento.stl
+  ruta: disenos/papa-noel-tejido/acento.stl
+  gramos: 15.4
+  color: blanco
+- archivo: acento2.stl
+  ruta: disenos/papa-noel-tejido/acento2.stl
+  gramos: 1.1
+  color: piel
+- archivo: acento3.stl
+  ruta: disenos/papa-noel-tejido/acento3.stl
+  gramos: 7.6
+  color: negro
+gramos: 98.2
+tiempo_min: 301
+tiempo: 5 h 01 min
+costo_filamento: 3926
+precio: 11800
+material: PLA
+colores_render:
+- rojo
+- verde
+- azul
+fotos:
+- archivo: 1.jpg
+  color: rojo
+- archivo: 2.jpg
+  color: verde
+- archivo: 3.jpg
+  color: azul
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.

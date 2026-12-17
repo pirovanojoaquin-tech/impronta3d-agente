@@ -1,0 +1,49 @@
+nombre: Golosinero tejido con tapa de gorro de Papá Noel
+descripcion: Frasco redondo de 10 cm con textura de punto y tapa con forma de gorro
+  de Papá Noel, con ribete y pompón blancos. Para tener caramelos, bombones o garrapiñadas
+  a mano en la mesa de Navidad.
+inspiracion: Los frascos navideños con tapa de gorro de Papá Noel. Diseño propio en
+  3 colores (AMS), frasco y tapa por separado.
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: golosinero-tejido-gorro-papa-noel
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/cuerpo.stl
+  gramos: 88.1
+- archivo: tapa.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/tapa.stl
+  gramos: 37.6
+  color: rojo
+- archivo: piel.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/piel.stl
+  gramos: 20.4
+  color: blanco
+- archivo: golosinas.stl
+  ruta: disenos/golosinero-tejido-gorro-papa-noel/golosinas.stl
+  gramos: 0.0
+  color: verde
+  foto: true
+gramos: 146.2
+tiempo_min: 356
+tiempo: 5 h 56 min
+costo_filamento: 5847
+precio: 17600
+material: PLA
+colores_render:
+- blanco
+- crema
+- verde
+fotos:
+- archivo: 1.jpg
+  color: blanco
+- archivo: 2.jpg
+  color: crema
+- archivo: 3.jpg
+  color: verde
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.

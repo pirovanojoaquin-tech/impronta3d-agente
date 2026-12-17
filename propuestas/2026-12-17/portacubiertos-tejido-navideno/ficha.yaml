@@ -1,0 +1,49 @@
+nombre: Portacubiertos tejido navideño
+descripcion: Vaso de 10 cm con textura de punto para tener los cubiertos a mano en
+  la mesa de Navidad, con cinta roja, moño y hojas de acebo. El resto del año, portalápices
+  o florero seco.
+inspiracion: Los portacubiertos de tela y crochet de las mesas navideñas nórdicas.
+  Diseño propio en 3 colores (AMS).
+origen: propio
+printables_id: null
+url: null
+autor: Impronta 3D
+licencia: Diseño propio
+licencia_nombre: Diseño propio de Impronta 3D (sin restricciones)
+diseno: portacubiertos-tejido
+piezas:
+- archivo: cuerpo.stl
+  ruta: disenos/portacubiertos-tejido/cuerpo.stl
+  gramos: 71.9
+- archivo: cinta.stl
+  ruta: disenos/portacubiertos-tejido/cinta.stl
+  gramos: 11.9
+  color: rojo
+- archivo: acebo.stl
+  ruta: disenos/portacubiertos-tejido/acebo.stl
+  gramos: 1.8
+  color: verde
+- archivo: cubiertos.stl
+  ruta: disenos/portacubiertos-tejido/cubiertos.stl
+  gramos: 0.0
+  color: gris
+  foto: true
+gramos: 85.6
+tiempo_min: 214
+tiempo: 3 h 34 min
+costo_filamento: 3424
+precio: 10300
+material: PLA
+colores_render:
+- crema
+- blanco
+- verde
+fotos:
+- archivo: 1.jpg
+  color: crema
+- archivo: 2.jpg
+  color: blanco
+- archivo: 3.jpg
+  color: verde
+estimacion: Gramos y tiempo estimados con perfil genérico (0,2 mm, 15 % relleno, 2
+  perímetros). Verificar en Bambu Studio antes de cotizar piezas grandes.
