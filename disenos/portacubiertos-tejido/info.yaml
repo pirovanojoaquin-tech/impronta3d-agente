@@ -1,0 +1,8 @@
+nombre: Portacubiertos tejido navideño
+descripcion: Vaso de 10 cm con textura de punto para tener los cubiertos a mano en la mesa de Navidad, con cinta roja, moño y hojas de acebo. El resto del año, portalápices o florero seco.
+inspiracion: Los portacubiertos de tela y crochet de las mesas navideñas nórdicas. Diseño propio en 3 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: cinta.scad, color: rojo}
+  - {archivo: acebo.scad, color: verde}
+  - {archivo: cubiertos.scad, color: gris, foto: true}

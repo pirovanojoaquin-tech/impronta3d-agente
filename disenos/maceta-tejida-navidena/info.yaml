@@ -1,0 +1,8 @@
+nombre: Maceta tejida navideña
+descripcion: Maceta de 11 cm con textura de punto, banda crema con copos rojos y agujero de drenaje. Para el pinito, la flor de Navidad o una suculenta; queda como un adorno más de la casa.
+inspiracion: Los cubremacetas tejidos de la deco nórdica de invierno. Diseño propio en 3 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: banda.scad, color: crema}
+  - {archivo: copos.scad, color: rojo}
+  - {archivo: pino.scad, color: verde, foto: true}

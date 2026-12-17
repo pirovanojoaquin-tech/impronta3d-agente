@@ -1,0 +1,8 @@
+nombre: Búho tejido con moñito
+descripcion: Búho de 13 cm con textura de punto, panza y ojos grandes color crema, piquito y patitas dorados y moñito rojo. Para la repisa, la mesa de Navidad o el cuarto de los chicos.
+inspiracion: Los búhos tejidos de la deco nórdica "cozy". Diseño propio en 4 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: acento.scad, color: crema}
+  - {archivo: acento2.scad, color: dorado}
+  - {archivo: acento3.scad, color: rojo}

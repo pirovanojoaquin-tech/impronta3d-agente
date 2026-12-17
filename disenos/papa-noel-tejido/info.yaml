@@ -1,0 +1,8 @@
+nombre: Papá Noel tejido
+descripcion: Papá Noel de 15 cm con textura de punto, abrigo y gorro rojos, barba y pompón blancos, cinturón negro con hebilla y carita con nariz. Para la repisa, la mesa navideña o al pie del árbol.
+inspiracion: Los Papá Noel tejidos de la deco navideña nórdica "cozy". Diseño propio en 4 colores (AMS).
+piezas:
+  - cuerpo.scad
+  - {archivo: acento.scad, color: blanco}
+  - {archivo: acento2.scad, color: piel}
+  - {archivo: acento3.scad, color: negro}
