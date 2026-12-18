@@ -52,3 +52,21 @@ colores_png:
 - negro
 - rojo
 - azul
+en_uso:
+  escena: apoyado
+  margen: 1.1
+  recorte:
+  - 0
+  - 600
+  - 2400
+  - 3600
+  foto:
+    id: TgdGlcJX75A
+    nombre: mesa-navidad-servilletas-rojas
+  color: crema
+  angulo: 18
+  giro: -20
+  punto:
+  - 440
+  - 2780
+  escala: 1.8

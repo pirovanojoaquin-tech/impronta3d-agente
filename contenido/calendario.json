@@ -1825,7 +1825,17 @@
     "imagenes": [
       "contenido/media/2026-12-18/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·vino-nieve-dorado·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 3,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-18-post",
@@ -1841,7 +1851,17 @@
       "contenido/media/2026-12-18/post-5.jpg"
     ],
     "caption": "La bienvenida más cálida empieza en la puerta 🎄\n\nCorona de 16 cm con textura de punto, como tejida a mano, con moño y bayas rojas. Colgala en la puerta o la pared, o apoyala en la mesa con una vela en el medio.\n\nDiseño exclusivo Impronta 3D, en verde, crema o blanco ✨\n#coronanavideña #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·vino-nieve-dorado·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 3,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-18-historia-2",
@@ -1852,7 +1872,17 @@
     "imagenes": [
       "contenido/media/2026-12-18/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·vino-nieve-dorado·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 3,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-18-reel",
@@ -1875,32 +1905,64 @@
     "imagenes": [
       "contenido/media/2026-12-18/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·vino-nieve-dorado·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 3,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-19-historia-1",
     "fecha": "2026-12-19",
     "hora": "10:00",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "papa-noel-tejido",
     "imagenes": [
       "contenido/media/2026-12-19/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "sangre·noche-nieve-dorado·liso·serif",
+      "temporada": "fiestas",
+      "portada": "sangre",
+      "fondo": "liso",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-19-post",
     "fecha": "2026-12-19",
     "hora": "12:30",
     "tipo": "CAROUSEL",
-    "producto": null,
+    "producto": "papa-noel-tejido",
     "imagenes": [
       "contenido/media/2026-12-19/post-1.jpg",
       "contenido/media/2026-12-19/post-2.jpg",
-      "contenido/media/2026-12-19/post-3.jpg"
+      "contenido/media/2026-12-19/post-3.jpg",
+      "contenido/media/2026-12-19/post-4.jpg",
+      "contenido/media/2026-12-19/post-5.jpg"
     ],
-    "caption": "¿No llegaste con los regalos? Regalá deco para Reyes 👑✨\n\nImprimimos todo a pedido. Si lo encargás esta semana, lo tenés antes del 6 de enero.\n\nFiguras tejidas, faroles con vela LED y adornos para el árbol: escribinos por DM y te ayudamos a elegir.\n#reyes #regalos #decoracion #impronta3d\n#navidad #impresion3d",
-    "estado": "pendiente"
+    "caption": "Llegó el invitado que faltaba 🎅\n\nPapá Noel de 13 cm con textura de punto, como tejido a mano: abrigo y gorro rojos, barba y pompón blancos, cinturón con hebilla y carita con nariz. Queda precioso en la repisa, en la mesa navideña o al pie del árbol, y completa la familia de muñecos tejidos.\n\nDiseño exclusivo Impronta 3D ✨\n#papanoel #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "sangre·noche-nieve-dorado·liso·serif",
+      "temporada": "fiestas",
+      "portada": "sangre",
+      "fondo": "liso",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-19-historia-2",
@@ -1911,36 +1973,66 @@
     "imagenes": [
       "contenido/media/2026-12-19/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "sangre·noche-nieve-dorado·liso·serif",
+      "temporada": "fiestas",
+      "portada": "sangre",
+      "fondo": "liso",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-19-historia-3",
     "fecha": "2026-12-19",
     "hora": "20:30",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "papa-noel-tejido",
     "imagenes": [
       "contenido/media/2026-12-19/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "sangre·noche-nieve-dorado·liso·serif",
+      "temporada": "fiestas",
+      "portada": "sangre",
+      "fondo": "liso",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-20-historia-1",
     "fecha": "2026-12-20",
     "hora": "10:00",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "portacubiertos-tejido-navideno",
     "imagenes": [
       "contenido/media/2026-12-20/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "tarjeta·marca-nieve-rojo·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "tarjeta",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 4,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-20-post",
     "fecha": "2026-12-20",
     "hora": "12:30",
     "tipo": "CAROUSEL",
-    "producto": null,
+    "producto": "portacubiertos-tejido-navideno",
     "imagenes": [
       "contenido/media/2026-12-20/post-1.jpg",
       "contenido/media/2026-12-20/post-2.jpg",
@@ -1948,8 +2040,18 @@
       "contenido/media/2026-12-20/post-4.jpg",
       "contenido/media/2026-12-20/post-5.jpg"
     ],
-    "caption": "Tu mesa de Nochebuena en 3 pasos 🕯️🎄\n\n1️⃣ Un centro: una corona con una vela LED en el medio, o un farol.\n2️⃣ Detalles en cada lugar: servilleteros o un adornito con el nombre de cada invitado.\n3️⃣ Luz cálida: velas LED y guirnaldas, nada de luces frías.\n\nGuardalo para armar tu mesa 📌\n#mesanavideña #nochebuena #decoracionnavideña #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
-    "estado": "pendiente"
+    "caption": "La mesa del 24 empieza por los detalles 🍽️🎄\n\nPortacubiertos de 10 cm con textura de punto, cinta roja con moño y hojas de acebo. Tenés los cubiertos a mano y la mesa queda vestida de fiesta. El resto del año, portalápices o florero seco.\n\nDiseño exclusivo Impronta 3D, en el color que quieras ✨\n#mesanavideña #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "tarjeta·marca-nieve-rojo·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "tarjeta",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 4,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-20-historia-2",
@@ -1960,43 +2062,85 @@
     "imagenes": [
       "contenido/media/2026-12-20/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "tarjeta·marca-nieve-rojo·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "tarjeta",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 4,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-20-historia-3",
     "fecha": "2026-12-20",
     "hora": "20:30",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "portacubiertos-tejido-navideno",
     "imagenes": [
       "contenido/media/2026-12-20/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "tarjeta·marca-nieve-rojo·luces·serif2",
+      "temporada": "fiestas",
+      "portada": "tarjeta",
+      "fondo": "luces",
+      "titulo": "serif2",
+      "cierre": "cinta",
+      "combo": 4,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-21-historia-1",
     "fecha": "2026-12-21",
     "hora": "10:00",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "buho-tejido-con-monito",
     "imagenes": [
       "contenido/media/2026-12-21/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "collage·noche-nieve-dorado·rayas·impacto",
+      "temporada": "fiestas",
+      "portada": "collage",
+      "fondo": "rayas",
+      "titulo": "impacto",
+      "cierre": "dividido",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-21-post",
     "fecha": "2026-12-21",
     "hora": "12:30",
     "tipo": "CAROUSEL",
-    "producto": null,
+    "producto": "buho-tejido-con-monito",
     "imagenes": [
       "contenido/media/2026-12-21/post-1.jpg",
       "contenido/media/2026-12-21/post-2.jpg",
-      "contenido/media/2026-12-21/post-3.jpg"
+      "contenido/media/2026-12-21/post-3.jpg",
+      "contenido/media/2026-12-21/post-4.jpg",
+      "contenido/media/2026-12-21/post-5.jpg"
     ],
-    "caption": "Tu deco impresa en 3D te acompaña muchas Navidades si la cuidás así ✨\n\n🌞 Lejos del sol directo y de fuentes de calor.\n🕯️ En faroles y portavelas, siempre vela LED.\n🧽 Limpiala con un paño seco o apenas húmedo.\n📦 Al guardarla, envolvela en papel y en una caja.\n\nGuardalo para cuando desarmes el árbol 📌\n#decoracionnavideña #impresion3d #tips #impronta3d\n#navidad #decoracion",
-    "estado": "pendiente"
+    "caption": "Un búho con moñito para cuidar la casa estas fiestas 🦉✨\n\n13 cm con textura de punto, panza y ojos grandes color crema, piquito dorado y moñito rojo. Tierno, cálido y distinto: en la repisa, la biblioteca o el cuarto de los chicos.\n\nDiseño exclusivo Impronta 3D.\n#buho #decoracion #navidad2026 #deconavidad\n#navidad #impresion3d #impronta3d",
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "collage·noche-nieve-dorado·rayas·impacto",
+      "temporada": "fiestas",
+      "portada": "collage",
+      "fondo": "rayas",
+      "titulo": "impacto",
+      "cierre": "dividido",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-21-historia-2",
@@ -2007,43 +2151,85 @@
     "imagenes": [
       "contenido/media/2026-12-21/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "collage·noche-nieve-dorado·rayas·impacto",
+      "temporada": "fiestas",
+      "portada": "collage",
+      "fondo": "rayas",
+      "titulo": "impacto",
+      "cierre": "dividido",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-21-historia-3",
     "fecha": "2026-12-21",
     "hora": "20:30",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "buho-tejido-con-monito",
     "imagenes": [
       "contenido/media/2026-12-21/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "collage·noche-nieve-dorado·rayas·impacto",
+      "temporada": "fiestas",
+      "portada": "collage",
+      "fondo": "rayas",
+      "titulo": "impacto",
+      "cierre": "dividido",
+      "combo": 2,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-22-historia-1",
     "fecha": "2026-12-22",
     "hora": "10:00",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "golosinero-tejido-con-tapa-de-gorro-de-papa-noel",
     "imagenes": [
       "contenido/media/2026-12-22/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "arco·verde-nieve-dorado·luces·serif",
+      "temporada": "fiestas",
+      "portada": "arco",
+      "fondo": "luces",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 1,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-22-post",
     "fecha": "2026-12-22",
     "hora": "12:30",
     "tipo": "CAROUSEL",
-    "producto": null,
+    "producto": "golosinero-tejido-con-tapa-de-gorro-de-papa-noel",
     "imagenes": [
       "contenido/media/2026-12-22/post-1.jpg",
       "contenido/media/2026-12-22/post-2.jpg",
-      "contenido/media/2026-12-22/post-3.jpg"
+      "contenido/media/2026-12-22/post-3.jpg",
+      "contenido/media/2026-12-22/post-4.jpg",
+      "contenido/media/2026-12-22/post-5.jpg"
     ],
-    "caption": "La deco no se guarda el 25: ideas para seguir hasta Año Nuevo 🥂\n\n✨ Dejá la corona en la puerta hasta Reyes.\n✨ Sumá dorado a la mesa del 31: estrellas, velas y servilleteros.\n✨ Las figuras tejidas quedan lindas todo el invierno… ¡y todo el año en la repisa!\n\n#añonuevo #decoracion #deco #impronta3d\n#navidad #impresion3d",
-    "estado": "pendiente"
+    "caption": "¿Dónde van los caramelos de la mesa de Navidad? Acá 🍬🎅\n\nFrasco de 10 cm con textura de punto y tapa con forma de gorro de Papá Noel, con ribete y pompón blancos. Para caramelos, bombones o garrapiñadas, y para que los chicos los encuentren solos.\n\nDiseño exclusivo Impronta 3D ✨\n#mesanavideña #golosinas #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "arco·verde-nieve-dorado·luces·serif",
+      "temporada": "fiestas",
+      "portada": "arco",
+      "fondo": "luces",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 1,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-22-historia-2",
@@ -2054,42 +2240,85 @@
     "imagenes": [
       "contenido/media/2026-12-22/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "arco·verde-nieve-dorado·luces·serif",
+      "temporada": "fiestas",
+      "portada": "arco",
+      "fondo": "luces",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 1,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-22-historia-3",
     "fecha": "2026-12-22",
     "hora": "20:30",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "golosinero-tejido-con-tapa-de-gorro-de-papa-noel",
     "imagenes": [
       "contenido/media/2026-12-22/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "arco·verde-nieve-dorado·luces·serif",
+      "temporada": "fiestas",
+      "portada": "arco",
+      "fondo": "luces",
+      "titulo": "serif",
+      "cierre": "centro",
+      "combo": 1,
+      "claro": 5
+    }
   },
   {
     "id": "2026-12-23-historia-1",
     "fecha": "2026-12-23",
     "hora": "10:00",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "maceta-tejida-navidena",
     "imagenes": [
       "contenido/media/2026-12-23/historia-1.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·rojo-nieve-dorado·liso·sans",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "liso",
+      "titulo": "sans",
+      "cierre": "dividido",
+      "combo": 0,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-23-post",
     "fecha": "2026-12-23",
     "hora": "12:30",
     "tipo": "CAROUSEL",
-    "producto": null,
+    "producto": "maceta-tejida-navidena",
     "imagenes": [
       "contenido/media/2026-12-23/post-1.jpg",
-      "contenido/media/2026-12-23/post-2.jpg"
+      "contenido/media/2026-12-23/post-2.jpg",
+      "contenido/media/2026-12-23/post-3.jpg",
+      "contenido/media/2026-12-23/post-4.jpg",
+      "contenido/media/2026-12-23/post-5.jpg"
     ],
-    "caption": "¡Feliz Navidad de parte de Impronta 3D! 🎄✨\n\nGracias por llenar sus casas con nuestras piezas este año. Que estas fiestas vengan con mesas llenas, luz cálida y mucho abrazo.\n\nSeguimos tomando pedidos durante las fiestas: escribinos por DM.\n#felizNavidad #navidad2026 #felicesfiestas #impronta3d\n#navidad #decoracion #impresion3d",
-    "estado": "pendiente"
+    "caption": "El pinito de la mesa también se viste para la fiesta 🌲❄️\n\nMaceta de 11 cm con textura de punto, banda crema con copos rojos y agujero de drenaje. Para el pinito, la flor de Navidad o una suculenta: queda como un adorno más de la casa.\n\n¡Felices fiestas de parte de Impronta 3D! 🎄\n#maceta #decoracionnavideña #navidad2026 #deconavidad\n#navidad #decoracion #impresion3d #impronta3d",
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·rojo-nieve-dorado·liso·sans",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "liso",
+      "titulo": "sans",
+      "cierre": "dividido",
+      "combo": 0,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-23-historia-2",
@@ -2100,17 +2329,37 @@
     "imagenes": [
       "contenido/media/2026-12-23/historia-2.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·rojo-nieve-dorado·liso·sans",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "liso",
+      "titulo": "sans",
+      "cierre": "dividido",
+      "combo": 0,
+      "claro": 6
+    }
   },
   {
     "id": "2026-12-23-historia-3",
     "fecha": "2026-12-23",
     "hora": "20:30",
     "tipo": "STORY",
-    "producto": null,
+    "producto": "maceta-tejida-navidena",
     "imagenes": [
       "contenido/media/2026-12-23/historia-3.jpg"
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "estilo": {
+      "nombre": "polaroid·rojo-nieve-dorado·liso·sans",
+      "temporada": "fiestas",
+      "portada": "polaroid",
+      "fondo": "liso",
+      "titulo": "sans",
+      "cierre": "dividido",
+      "combo": 0,
+      "claro": 6
+    }
   }
 ]

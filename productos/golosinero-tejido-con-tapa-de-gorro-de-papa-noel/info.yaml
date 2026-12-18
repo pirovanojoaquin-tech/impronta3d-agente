@@ -52,3 +52,21 @@ colores_png:
 - negro
 - rojo
 - azul
+en_uso:
+  escena: apoyado
+  margen: 1.1
+  recorte:
+  - 0
+  - 600
+  - 2400
+  - 3600
+  foto:
+    id: Yk_QFVfDW_E
+    nombre: mesa-velas-regalo-madera
+  color: blanco
+  angulo: 12
+  giro: -20
+  punto:
+  - 1900
+  - 3360
+  escala: 1.55

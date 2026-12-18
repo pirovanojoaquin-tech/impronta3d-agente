@@ -53,18 +53,18 @@ dias:
       caption: |
         Llegó el invitado que faltaba 🎅
 
-        Papá Noel de 15 cm con textura de punto, como tejido a mano: abrigo y gorro rojos, barba y pompón blancos, cinturón con hebilla y carita con nariz. Queda precioso en la repisa, en la mesa navideña o al pie del árbol, y completa la familia de muñecos tejidos.
+        Papá Noel de 13 cm con textura de punto, como tejido a mano: abrigo y gorro rojos, barba y pompón blancos, cinturón con hebilla y carita con nariz. Queda precioso en la repisa, en la mesa navideña o al pie del árbol, y completa la familia de muñecos tejidos.
 
         Diseño exclusivo Impronta 3D ✨
         #papanoel #decoracionnavideña #navidad2026 #deconavidad
       slides:
-        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 15 cm", etiqueta: "Nuevo"}
-        - {tipo: "hero", titulo: "Como tejido a mano", subtitulo: "Papá Noel tejido · 15 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
-        - {tipo: "info", titulo: "Detalles que enamoran", items: ["Barba y pompón blancos", "Cinturón con hebilla", "Carita con nariz"]}
+        - {tipo: "portada", foto: "en-uso.jpg", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 13 cm", etiqueta: "Nuevo"}
+        - {tipo: "hero", titulo: "Como tejido a mano", subtitulo: "Papá Noel tejido · 13 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
+        - {tipo: "info", png: "hero.png", titulo: "Detalles que enamoran", items: ["Barba y pompón blancos", "Cinturón con hebilla", "Carita con nariz"]}
         - {tipo: "colores"}
         - {tipo: "cta_producto", nombre_corto: "el Papá Noel tejido"}
     historias:
-      - {tipo: "foto", producto: "papa-noel-tejido", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 15 cm"}
+      - {tipo: "foto", producto: "papa-noel-tejido", foto: "en-uso.jpg", etiqueta: "Nuevo", titulo: "Llegó Papá Noel", subtitulo: "Tejido, de 13 cm"}
       - {tipo: "texto", etiqueta: "Idea deco", titulo: "La familia completa", texto: "Papá Noel, pingüino, muñeco de nieve, reno y osito: armá tu escena navideña tejida en la repisa."}
       - {tipo: "hero", producto: "papa-noel-tejido", etiqueta: "Ideal para regalar", titulo: "Papá Noel tejido", subtitulo: "Para la repisa o la mesa"}
 
@@ -81,7 +81,7 @@ dias:
       slides:
         - {tipo: "portada", foto: "en-uso.jpg", titulo: "La mesa del 24, lista", subtitulo: "Portacubiertos tejido", etiqueta: "Nuevo"}
         - {tipo: "hero", titulo: "Cubiertos a mano", subtitulo: "Con cinta, moño y acebo", etiqueta: "Mesa navideña", sellos: ["Textura tejida", "3 colores", "A pedido"]}
-        - {tipo: "info", titulo: "Sirve todo el año", items: ["En Navidad, cubiertos a mano", "Después, portalápices", "O florero de ramas secas"]}
+        - {tipo: "info", png: "hero.png", titulo: "Sirve todo el año", items: ["En Navidad, cubiertos a mano", "Después, portalápices", "O florero de ramas secas"]}
         - {tipo: "colores"}
         - {tipo: "cta_producto", nombre_corto: "el portacubiertos"}
     historias:
@@ -102,7 +102,7 @@ dias:
       slides:
         - {tipo: "portada", foto: "en-uso.jpg", titulo: "Un búho muy elegante", subtitulo: "Tejido, con moñito rojo", etiqueta: "Nuevo"}
         - {tipo: "hero", titulo: "Ojos grandes, moño rojo", subtitulo: "Búho tejido · 13 cm", etiqueta: "Diseño propio", sellos: ["Textura tejida", "4 colores", "A pedido"]}
-        - {tipo: "info", titulo: "Por qué gusta tanto", items: ["Tierno sin ser infantil", "Va en cualquier repisa", "Queda todo el año"]}
+        - {tipo: "info", png: "hero.png", titulo: "Por qué gusta tanto", items: ["Tierno sin ser infantil", "Va en cualquier repisa", "Queda todo el año"]}
         - {tipo: "colores"}
         - {tipo: "cta_producto", nombre_corto: "el búho tejido"}
     historias:
@@ -144,7 +144,7 @@ dias:
       slides:
         - {tipo: "portada", foto: "en-uso.jpg", titulo: "El pinito, abrigado", subtitulo: "Maceta tejida navideña", etiqueta: "Nuevo"}
         - {tipo: "hero", titulo: "Con copos de nieve", subtitulo: "Maceta tejida · 11 cm", etiqueta: "Diseño propio", sellos: ["Con drenaje", "3 colores", "A pedido"]}
-        - {tipo: "info", titulo: "Para qué sirve", items: ["Pinito o flor de Navidad", "Suculentas el resto del año", "Tiene agujero de drenaje"]}
+        - {tipo: "info", png: "hero.png", titulo: "Para qué sirve", items: ["Pinito o flor de Navidad", "Suculentas el resto del año", "Tiene agujero de drenaje"]}
         - {tipo: "colores"}
         - {tipo: "cta_producto", nombre_corto: "la maceta tejida"}
     historias:

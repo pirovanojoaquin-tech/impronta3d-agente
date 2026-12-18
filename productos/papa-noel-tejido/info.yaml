@@ -1,5 +1,5 @@
 nombre: Papá Noel tejido
-descripcion: Papá Noel de 15 cm con textura de punto, abrigo y gorro rojos, barba
+descripcion: Papá Noel de 13 cm con textura de punto, abrigo y gorro rojos, barba
   y pompón blancos, cinturón negro con hebilla y carita con nariz. Para la repisa,
   la mesa navideña o al pie del árbol.
 personalizable: Color del abrigo a elección; barba y ribetes blancos, cinturón negro
@@ -49,3 +49,21 @@ colores_png:
 - negro
 - blanco
 - amarillo
+en_uso:
+  escena: apoyado
+  margen: 1.1
+  recorte:
+  - 0
+  - 600
+  - 2400
+  - 3600
+  foto:
+    id: kqUyFl6CE6c
+    nombre: mesa-velas-adornos-oscura
+  color: rojo
+  angulo: 10
+  giro: -20
+  punto:
+  - 1180
+  - 3020
+  escala: 1.55

@@ -52,3 +52,21 @@ colores_png:
 - negro
 - azul
 - amarillo
+en_uso:
+  escena: apoyado
+  margen: 1.1
+  recorte:
+  - 0
+  - 600
+  - 2400
+  - 3600
+  foto:
+    id: lcr5Br34gxQ
+    nombre: living-arbol-mesa-blanca
+  color: rojo
+  angulo: 15
+  giro: -20
+  punto:
+  - 760
+  - 2930
+  escala: 1.75

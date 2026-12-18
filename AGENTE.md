@@ -311,6 +311,23 @@ Estructura:
 
 Máximo ~600 caracteres antes de los hashtags.
 
+## Diseño variable y temporada (desde 17/12/2026, pedido del dueño)
+
+Las plantillas ya no son "siempre lo mismo": `python -m agente.planificar` elige solo un **tema por día**
+(`agente/disenio.py > elegir_tema`) y lo guarda en el calendario (`estilo`).
+- **Portada** (una de 6): foto a sangre, tarjeta flotante, collage, arco, polaroid o revista. Dos días seguidos nunca
+  repiten portada, colores, fondo, tipografía ni cierre.
+- **Paleta de temporada** (`config.yaml > temporadas`, según la fecha del post): fiestas (1/12 al 6/1: rojo, verde,
+  dorado, nieve y copos), verano, otoño, invierno, primavera. El logo y el nombre no cambian.
+- **Validaciones** (el plan no se genera si fallan): cada post tiene `producto` y su slide 1 es
+  `{tipo: portada, foto: en-uso.jpg, ...}`. **Prohibido** abrir el post con `info`, `cta` o placas de texto; los
+  saludos y recordatorios van en historias.
+- `estilo: {portada: collage}` en el día del plan fija algo a mano; `--desde AAAA-MM-DD` rehace solo desde esa fecha.
+- **Piezas solo para la foto** en diseños propios: `{archivo: cubiertos.scad, color: gris, foto: true}` (cubiertos,
+  golosinas, plantas): salen en renders e imágenes en uso pero no suman gramos ni precio.
+- **Antes de cerrar la semana, mirá la grilla:** `python -m agente.grilla <último día del plan>` (contenido/grilla/).
+- Si la imagen en uso no es "de frente" y el recorte deja afuera el producto, agregá `foco: [x, y]` (0 a 1) a la receta.
+
 ## Carrusel (5 o 6 slides, estilo catálogo)
 
 **Obligatorio desde 3/11/2026:** el carrusel de cada producto lleva su **imagen en uso** (slide 1 o 2, con
