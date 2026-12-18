@@ -41,3 +41,14 @@ escala: null
 problema: Los caramelos y bombones de la mesa navideña quedan en bolsas o platos sueltos;
   el frasco con tapa los guarda y decora.
 ml_titulo: Golosinero Navideño Frasco Tapa Gorro Papa Noel Caramelos
+medidas_mm:
+  largo: 139
+  ancho: 115
+  alto: 166
+colores_png:
+- blanco
+- crema
+- verde
+- negro
+- rojo
+- azul

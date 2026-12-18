@@ -38,3 +38,14 @@ piezas:
   color: rojo
 escala: null
 ml_titulo: Buho Tejido Decoracion Figura Navidad Adorno Repisa Regalo
+medidas_mm:
+  largo: 79
+  ancho: 75
+  alto: 102
+colores_png:
+- marroncito
+- gris
+- blanco
+- negro
+- rojo
+- azul

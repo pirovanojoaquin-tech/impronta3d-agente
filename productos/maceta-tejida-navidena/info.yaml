@@ -41,3 +41,14 @@ escala: null
 problema: El pinito o la flor de Navidad vienen en maceta de plástico fea; esta la
   viste para la fiesta y tiene drenaje.
 ml_titulo: Maceta Navideña Tejida Decoracion Navidad Pino Flor Drenaje
+medidas_mm:
+  largo: 117
+  ancho: 117
+  alto: 204
+colores_png:
+- rojo
+- verde
+- blanco
+- negro
+- azul
+- amarillo

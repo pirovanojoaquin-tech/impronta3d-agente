@@ -41,3 +41,14 @@ escala: null
 problema: En la mesa de Navidad los cubiertos quedan lejos o desparramados; así están
   a mano y la mesa queda vestida.
 ml_titulo: Portacubiertos Navideño Tejido Mesa Navidad Decoracion Moño
+medidas_mm:
+  largo: 85
+  ancho: 79
+  alto: 169
+colores_png:
+- crema
+- blanco
+- verde
+- negro
+- rojo
+- azul

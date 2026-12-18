@@ -38,3 +38,14 @@ piezas:
   color: negro
 escala: null
 ml_titulo: Papa Noel Tejido Adorno Navidad Figura Decoracion Navideña
+medidas_mm:
+  largo: 78
+  ancho: 76
+  alto: 133
+colores_png:
+- rojo
+- verde
+- azul
+- negro
+- blanco
+- amarillo
