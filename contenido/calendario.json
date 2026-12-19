@@ -1987,7 +1987,7 @@
     "imagenes": [
       "contenido/media/2026-12-19/historia-2.jpg"
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "estilo": {
       "nombre": "sangre·noche-nieve-dorado·liso·serif",
       "temporada": "fiestas",
@@ -1997,7 +1997,9 @@
       "cierre": "centro",
       "combo": 2,
       "claro": 6
-    }
+    },
+    "ig_media_id": "18112912931528296",
+    "publicado_en": "2026-12-19T16:13:53-03:00"
   },
   {
     "id": "2026-12-19-historia-3",
