@@ -2084,7 +2084,7 @@
     "imagenes": [
       "contenido/media/2026-12-20/historia-2.jpg"
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "estilo": {
       "nombre": "tarjeta·marca-nieve-rojo·luces·serif2",
       "temporada": "fiestas",
@@ -2094,7 +2094,9 @@
       "cierre": "cinta",
       "combo": 4,
       "claro": 5
-    }
+    },
+    "ig_media_id": "17898915159457638",
+    "publicado_en": "2026-12-20T16:13:32-03:00"
   },
   {
     "id": "2026-12-20-historia-3",
